@@ -1,4 +1,5 @@
 import { useTranslations } from "next-intl"
+import { Link } from "@/src/i18n/navigation"
 import {
   Accordion,
   AccordionContent,
@@ -35,6 +36,7 @@ const faqKeys = [
 
 export function FAQ() {
   const t = useTranslations("faq")
+  const footer = useTranslations("footer")
 
   return (
     <section className="py-24 lg:py-32 bg-background">
@@ -64,6 +66,11 @@ export function FAQ() {
                     </AccordionTrigger>
                     <AccordionContent forceMount className="text-muted-foreground leading-relaxed pb-4">
                       {t(`questions.${questionKey}.answer`)}
+                      {questionKey === "isStudioAccessible" && (
+                        <p className="mt-3">
+                          <Link href="/accessibility" className="font-medium text-foreground underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4">{footer("accessibilityStatement")}</Link>
+                        </p>
+                      )}
                     </AccordionContent>
                   </AccordionItem>
                 ))}

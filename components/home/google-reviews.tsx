@@ -1,12 +1,13 @@
 import { Star } from "lucide-react"
 import { useTranslations } from "next-intl"
 
-function StarRating({ rating }: { rating: number }) {
+function StarRating({ rating, label }: { rating: number; label?: string }) {
   return (
-    <div className="flex gap-0.5">
+    <div className="flex gap-0.5" role={label ? "img" : undefined} aria-label={label} aria-hidden={!label || undefined}>
       {[...Array(5)].map((_, i) => (
         <Star
           key={i}
+          aria-hidden="true"
           className={`h-4 w-4 ${
             i < rating ? "fill-yellow-400 text-yellow-400" : "fill-muted text-muted"
           }`}
@@ -63,6 +64,7 @@ export function GoogleReviews() {
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center justify-center gap-2 hover:opacity-80 transition-opacity"
+            aria-label={t("ratingLabel", { rating: t("rating") })}
           >
             <StarRating rating={5} />
             <span className="text-2xl font-bold">{t("rating")}</span>
@@ -76,7 +78,7 @@ export function GoogleReviews() {
               className="bg-card border border-border rounded-2xl p-8 hover:shadow-lg transition-shadow flex flex-col"
             >
               <div className="mb-4">
-                <StarRating rating={review.rating} />
+                <StarRating rating={review.rating} label={t("ratingLabel", { rating: review.rating })} />
               </div>
               <p className="text-sm text-foreground leading-relaxed flex-grow">
                 &quot;{review.text}&quot;

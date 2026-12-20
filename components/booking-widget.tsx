@@ -3,6 +3,8 @@
 import Script from "next/script"
 import { useEffect, useRef, useState } from "react"
 import { TrackedAnchor } from "@/components/tracked-anchor"
+import { useTranslations } from "next-intl"
+import { Link } from "@/src/i18n/navigation"
 
 const widgetScript = "https://widget.monkeybook.io/widget.js?account=695c2746b187ec242a817de4"
 
@@ -14,6 +16,7 @@ export function BookingWidget({ url, title, locale, workshop, fallbackLabel, min
   fallbackLabel: string
   minHeight?: number
 }) {
+  const t = useTranslations("accessibility")
   const container = useRef<HTMLDivElement>(null)
   const [failed, setFailed] = useState(false)
 
@@ -37,7 +40,7 @@ export function BookingWidget({ url, title, locale, workshop, fallbackLabel, min
       href={url}
       event="booking_link_clicked"
       properties={{ locale, workshop, destination: "monkeybook" }}
-      className="font-medium underline underline-offset-4"
+      className="font-medium underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
     >
       {fallbackLabel}
     </TrackedAnchor>
@@ -45,6 +48,10 @@ export function BookingWidget({ url, title, locale, workshop, fallbackLabel, min
 
   return (
     <>
+      <div className="mb-6 flex flex-wrap justify-center gap-x-6 gap-y-3 text-center text-foreground">
+        {fallback}
+        <Link href="/accessibility#accessibility-contact" className="font-medium underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">{t("bookingAssistance")}</Link>
+      </div>
       <div
         ref={container}
         className="monkeybook-widget-container"
@@ -53,10 +60,8 @@ export function BookingWidget({ url, title, locale, workshop, fallbackLabel, min
         hidden={failed}
       />
       <Script src={widgetScript} strategy="afterInteractive" onError={() => setFailed(true)} />
-      {failed && <p className="text-center">{fallback}</p>}
       <noscript>
         <style>{".monkeybook-widget-container { display: none; }"}</style>
-        <p className="text-center">{fallback}</p>
       </noscript>
     </>
   )

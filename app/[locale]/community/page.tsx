@@ -52,8 +52,8 @@ export default async function CommunityPage({ params }: LocalePageProps) {
               {/* Right side - Video */}
               <div className="rounded-xl overflow-hidden max-w-[320px] mx-auto">
                 <video
-                  autoPlay
-                  loop
+                  controls
+                  preload="metadata"
                   muted
                   playsInline
                   className="w-full h-auto"

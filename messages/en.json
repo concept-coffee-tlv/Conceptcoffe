@@ -54,6 +54,7 @@
   "reviews": {
     "googleReviews": "Google Reviews",
     "rating": "5.0",
+    "ratingLabel": "{rating} out of 5 stars",
     "review1": {
       "text": "Had the pleasure of participating in a coffee workshop at Concept Coffee today. I was a bit skeptical at first, I don't think of myself as a huge coffee person, but I was blown away. Evan is so knowledgeable and he made the topic interesting and approachable. I never really thought much about where my coffee was coming from, how it started out or why it tasted bitter, acidic or a specific flavor. I am going to be paying more attention next time I go to a coffee shop! Thank you Evan!",
       "author": "Lynn Burris"
@@ -151,7 +152,7 @@
       },
       "isStudioAccessible": {
         "question": "Is the studio accessible?",
-        "answer": "If you have specific accessibility needs, please reach out in advance and we'll do our best to accommodate."
+        "answer": "The studio has step-free ground-floor access and room for wheelchair circulation. The restroom is not wheelchair-accessible. See our accessibility statement for details."
       },
       "howToContact": {
         "question": "How can I contact Concept:Coffee?",
@@ -178,6 +179,7 @@
     "communityLink": "Community",
     "aboutUs": "About Us",
     "policies": "Policies",
+    "accessibilityStatement": "Accessibility Statement",
     "copyright": "© {year} concept:coffee. All rights reserved."
   },
   "languageSwitcher": {
@@ -444,6 +446,7 @@
     "playVideo": "Play background video",
     "pauseVideo": "Pause background video",
     "openBooking": "Open booking in Monkeybook",
+    "bookingAssistance": "Get help with booking or accessibility",
     "founderPhoto": "Evan, founder of Concept:Coffee",
     "studioMap": "Map of the Concept:Coffee studio",
     "workshopPhoto": "{workshop}, photo {number}",

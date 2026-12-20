@@ -54,6 +54,7 @@
   "reviews": {
     "googleReviews": "ביקורות גוגל",
     "rating": "5.0",
+    "ratingLabel": "{rating} מתוך 5 כוכבים",
     "review1": {
       "text": "היה לי העונג להשתתף בסדנת קפה ב-Concept Coffee היום. הייתי קצת ספקנית בהתחלה, אני לא חושבת את עצמי כחובבת קפה גדולה, אבל הייתי המומה. אוון כל כך בקיא והוא הפך את הנושא למעניין ונגיש. אף פעם לא באמת חשבתי על מאיפה הקפה שלי מגיע, איך הוא התחיל או מה חשיבות הטעמים השונים. אני הולכת לשים לב יותר בפעם הבאה שאלך לבית קפה! תודה אוון!",
       "author": "Lynn Burris"
@@ -151,7 +152,7 @@
       },
       "isStudioAccessible": {
         "question": "האם הסטודיו נגיש?",
-        "answer": "אם יש לכם צרכי נגישות ספציפיים, אנא פנו אלינו מראש ונעשה כמיטב יכולתנו להתאים."
+        "answer": "הסטודיו נמצא בקומת הקרקע עם כניסה ללא מדרגות ומרחב תנועה לכיסאות גלגלים. בית השימוש אינו נגיש לכיסאות גלגלים. לפרטים נוספים ראו הצהרת הנגישות."
       },
       "howToContact": {
         "question": "איך אפשר ליצור קשר עם Concept:Coffee?",
@@ -178,6 +179,7 @@
     "communityLink": "הקהילה",
     "aboutUs": "אודותינו",
     "policies": "מדיניות",
+    "accessibilityStatement": "הצהרת נגישות",
     "copyright": "© {year} concept:coffee. כל הזכויות שמורות."
   },
   "languageSwitcher": {
@@ -444,6 +446,7 @@
     "playVideo": "הפעלת סרטון הרקע",
     "pauseVideo": "השהיית סרטון הרקע",
     "openBooking": "פתיחת ההזמנה ב־Monkeybook",
+    "bookingAssistance": "קבלת סיוע בהזמנה או בנושא נגישות",
     "founderPhoto": "אוון, מייסד Concept:Coffee",
     "studioMap": "מפת סטודיו Concept:Coffee",
     "workshopPhoto": "{workshop}, תמונה {number}",
