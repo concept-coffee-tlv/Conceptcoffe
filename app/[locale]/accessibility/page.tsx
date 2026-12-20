@@ -21,6 +21,8 @@ const copy = {
       "An alternative link to the booking service and contact options for assisted booking.",
     ],
     websiteStatus: "Our target is level AA. Full conformity has not yet been established: selected pages were checked in Chrome in November 2026 using automated WCAG 2.1 A/AA checks and keyboard testing. Other browsers and dedicated screen readers have not been comprehensively verified. We are continuing to review and improve accessibility.",
+    useTitle: "Using the website",
+    useText: "Chrome was used for our documented browser checks. You can move between links and controls using Tab and Shift+Tab, activate them with Enter or Space where applicable, and use Escape to close navigation menus. The website supports the browser’s built-in zoom controls; please contact us if you encounter a difficulty with your browser or assistive technology.",
     limitationsTitle: "Known limitations and third-party services",
     limitationsText: "The booking and payment system, embedded Google Maps and other external content are provided by third parties. Their full accessibility has not been independently verified. If you have difficulty obtaining information from these services, contact us directly for the information or an alternative way to receive the service. We will update this statement when we identify significant barriers or temporary accessibility disruptions.",
     bookingTitle: "Accessible booking and assistance",
@@ -28,16 +30,19 @@ const copy = {
     studioTitle: "Studio and workshop accessibility",
     studioLocation: "Studio address",
     studioArrangements: [
-      "The studio is on the ground floor and the entrance is step-free.",
+      "The studio is on the ground floor, with step-free access from the street to the teaching area. No elevator is needed.",
       "There is room for wheelchair circulation in the teaching area. The clear entrance width has not yet been measured.",
-      "There is a restroom in the studio, but it is not wheelchair-accessible.",
-      "Details of nearby accessible public parking and the accessible route from public transit are being verified. Contact us for assistance planning your arrival.",
+      "There is a restroom in the studio, but it is not wheelchair-accessible. We have not yet confirmed an alternative accessible restroom nearby.",
+      "There is no dedicated parking at the studio; visitors rely on public street parking and nearby car parks. The location of accessible parking bays and the accessible route from parking or public transport have not yet been verified.",
+      "Guide dogs and other service animals are welcome.",
+      "Seated participation and adjusted teaching formats are available.",
+      "No dedicated hearing-assistance equipment at the studio has been confirmed. Contact us to discuss communication arrangements.",
     ],
     workshopText: "Our workshops can be tailored to participants' needs. Please let us know if you need adjustments to seating, participation, the pace of demonstrations, or the way information is presented. We will discuss suitable arrangements and alternatives with you.",
     offsiteText: "For workshops at other venues, please contact us to discuss the accessibility arrangements for the specific location.",
     contactTitle: "Contact us about accessibility",
     contactName: "Evan Goel — founder and accessibility contact",
-    contactText: "To report an accessibility issue, request an accommodation or ask about access to a workshop, please contact us. If possible, include the relevant page or service and describe what would help you. We will review your request promptly, provide an alternative way to receive the service as soon as possible, and address reported accessibility barriers within the time required by law.",
+    contactText: "To report an accessibility issue, request an accommodation or ask about access to a workshop, please contact us. If possible, include the page or service, what you were trying to do, and the browser, device or assistive technology used. These details are optional; you do not need to provide a medical diagnosis. We will review your request promptly, provide an alternative way to receive the service as soon as possible, and address reported accessibility barriers within the time required by law.",
     phone: "Phone",
     email: "Email",
     whatsapp: "WhatsApp",
@@ -57,6 +62,8 @@ const copy = {
       "קישור חלופי לשירות ההזמנות ואפשרות ליצירת קשר לקבלת סיוע בהזמנה.",
     ],
     websiteStatus: "רמת היעד היא AA. עמידה מלאה בתקן טרם אומתה: בנובמבר 2026 נבדקו דפים נבחרים בדפדפן Chrome באמצעות בדיקות אוטומטיות לפי WCAG 2.1 ברמות A ו־AA ובדיקות ניווט במקלדת. דפדפנים אחרים וקוראי מסך ייעודיים טרם נבדקו באופן מקיף. אנו ממשיכים לבדוק ולשפר את הנגישות.",
+    useTitle: "שימוש באתר",
+    useText: "בדיקות הדפדפן המתועדות נערכו ב־Chrome. ניתן לעבור בין קישורים ופקדים באמצעות Tab ו־Shift+Tab, להפעיל אותם באמצעות Enter או מקש הרווח לפי הצורך, ולסגור תפריטי ניווט באמצעות Escape. ניתן להשתמש בכלי הגדלת התצוגה של הדפדפן. אם נתקלתם בקושי בשימוש בדפדפן או בטכנולוגיה מסייעת, אנא פנו אלינו.",
     limitationsTitle: "מגבלות ידועות ושירותים של צדדים שלישיים",
     limitationsText: "מערכת ההזמנות והתשלומים, מפות Google המוטמעות באתר ותכנים חיצוניים נוספים מסופקים על ידי צדדים שלישיים. נגישותם המלאה טרם אומתה בבדיקה עצמאית. אם נתקלתם בקושי בקבלת מידע או שירות באמצעותם, ניתן לפנות אלינו ישירות לקבלת המידע או לקבלת השירות בדרך חלופית. נעדכן הצהרה זו כאשר יתגלו חסמי נגישות משמעותיים או תקלות נגישות זמניות.",
     bookingTitle: "הזמנה נגישה וקבלת סיוע",
@@ -64,16 +71,19 @@ const copy = {
     studioTitle: "נגישות הסטודיו והסדנאות",
     studioLocation: "כתובת הסטודיו",
     studioArrangements: [
-      "הסטודיו נמצא בקומת הקרקע והכניסה אליו ללא מדרגות.",
+      "הסטודיו נמצא בקומת הקרקע, עם גישה ללא מדרגות מהרחוב ועד אזור ההדרכה. אין צורך במעלית.",
       "באזור ההדרכה יש מרחב תנועה לכיסאות גלגלים. רוחב המעבר הפנוי בכניסה טרם נמדד.",
-      "בסטודיו יש בית שימוש שאינו נגיש לכיסאות גלגלים.",
-      "פרטי חניות נגישות ציבוריות בקרבת הסטודיו והדרך הנגישה מתחבורה ציבורית נמצאים בבדיקה. ניתן לפנות אלינו לקבלת סיוע בתכנון ההגעה.",
+      "בסטודיו יש בית שימוש שאינו נגיש לכיסאות גלגלים. טרם אומתה חלופה נגישה בקרבת המקום.",
+      "אין לסטודיו חניה ייעודית; ההגעה ברכב מבוססת על חניה ציבורית ברחוב ובחניונים סמוכים. מיקום חניות נגישות והדרך הנגישה מהחניה או מתחבורה ציבורית טרם אומתו.",
+      "ניתן להגיע עם כלב נחייה או חיית שירות אחרת.",
+      "ניתן להשתתף בישיבה ולהתאים את אופן ההדרכה לצורכי המשתתפים.",
+      "טרם אומת קיומו של ציוד עזר ייעודי לשמיעה בסטודיו. ניתן לפנות אלינו לבירור התאמות תקשורת.",
     ],
-    workshopText: "ניתן להתאים את הסדנאות לצורכי המשתתפים. נשמח לשוחח אתכם על התאמות בישיבה, באופן ההשתתפות, בקצב ההדגמות ובאופן הצגת המידע, ולבחון התאמות וחלופות מתאימות.",
+    workshopText: "הסדנאות מתקיימות בתיאום מראש וניתן להתאימן לצורכי המשתתפים. אם דרוש לכם סיוע בהגעה, בישיבה, בקצב ההדגמות או באופן הצגת המידע, ניתן לפנות אלינו כדי לבחון התאמות וחלופות מתאימות.",
     offsiteText: "לסדנאות המתקיימות במקומות אחרים, ניתן לפנות אלינו לבירור הסדרי הנגישות של המקום הספציפי.",
     contactTitle: "יצירת קשר בנושא נגישות",
     contactName: "אוון גואל — מייסד ואיש הקשר לנושא נגישות",
-    contactText: "לדיווח על בעיית נגישות, לבקשת התאמה או לבירור נגישות לסדנה, ניתן לפנות אלינו. ככל שניתן, ציינו את העמוד או השירות הרלוונטי ואת ההתאמה הנדרשת. נבחן את הפנייה בהקדם, נספק דרך חלופית לקבלת השירות בהקדם האפשרי, ונפעל לטיפול בליקויי נגישות במסגרת המועדים הקבועים בדין.",
+    contactText: "לדיווח על בעיית נגישות, לבקשת התאמה או לבירור נגישות לסדנה, ניתן לפנות אלינו. אם אפשר, ציינו את העמוד או השירות, הפעולה שניסיתם לבצע ואת הדפדפן, המכשיר או הטכנולוגיה המסייעת שבשימושכם. מסירת פרטים אלה היא רשות, ואין צורך למסור אבחנה רפואית. נבחן את הפנייה בהקדם, נספק דרך חלופית לקבלת השירות בהקדם האפשרי, ונפעל לטיפול בליקויי נגישות במסגרת המועדים הקבועים בדין.",
     phone: "טלפון",
     email: "דוא״ל",
     whatsapp: "וואטסאפ",
@@ -112,6 +122,10 @@ export default async function AccessibilityPage({ params }: LocalePageProps) {
               {t.websiteFeatures.map((feature) => <li key={feature}>{feature}</li>)}
             </ul>
             <p>{t.websiteStatus}</p>
+          </section>
+          <section aria-labelledby="using-the-website" className="space-y-4">
+            <h2 id="using-the-website" className="font-serif text-2xl md:text-3xl font-bold">{t.useTitle}</h2>
+            <p>{t.useText}</p>
           </section>
           <section aria-labelledby="known-limitations" className="space-y-4">
             <h2 id="known-limitations" className="font-serif text-2xl md:text-3xl font-bold">{t.limitationsTitle}</h2>
