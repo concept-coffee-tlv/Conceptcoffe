@@ -45,6 +45,10 @@ export const publicPages = {
     en: { title: "Special Classes and Pop-Up Coffee Workshops", description: "Explore Concept:Coffee’s one-off specialty coffee classes in Tel Aviv–Jaffa, including the Blend Lab workshop archive." },
     he: { title: "סדנאות קפה מיוחדות", description: "גלו את הסדנאות החד-פעמיות של Concept:Coffee בתל אביב-יפו, ובהן סדנת Blend Lab מארכיון הסטודיו." },
   },
+  "/privacy": {
+    en: { title: "Privacy Policy", description: "Learn how Concept:Coffee handles personal information, booking and inquiries, third-party services, privacy settings and your rights." },
+    he: { title: "מדיניות פרטיות", description: "מידע על איסוף ועיבוד מידע אישי ב־Concept:Coffee, הזמנות ופניות, שירותים חיצוניים, הגדרות פרטיות וזכויותיכם." },
+  },
   "/policy": {
     en: { title: "Booking, Cancellation and Privacy Policies", description: "Read Concept:Coffee’s terms for workshop bookings, cancellations and delivery, and learn how the studio handles personal information." },
     he: { title: "Booking, Cancellation and Privacy Policies", description: "Read Concept:Coffee’s terms for workshop bookings, cancellations and delivery, and learn how the studio handles personal information." },
@@ -130,7 +134,7 @@ export function pageMetadata(path: PublicPage) {
   return async ({ params }: LocalePageProps): Promise<Metadata> => {
     const { locale } = await params
     if (!hasLocale(routing.locales, locale)) return {}
-    // The policy body is currently available only in English.
+    // The booking and delivery terms body is currently available only in English.
     if (path === "/policy") return createPageMetadata({ locale: "en", path, copy: publicPages[path].en })
     return createPageMetadata({
       locale,

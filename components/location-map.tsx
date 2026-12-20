@@ -2,6 +2,7 @@ import { site, studioAddress, studioMapEmbed } from "@/lib/site"
 import { useLocale, useTranslations } from "next-intl"
 import { MapPin, Phone, Mail, Instagram } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import { ExternalEmbed } from "@/components/external-embed"
 
 export function LocationMap({ showContactInfo = false }: { showContactInfo?: boolean }) {
   const t = useTranslations("contact")
@@ -9,6 +10,7 @@ export function LocationMap({ showContactInfo = false }: { showContactInfo?: boo
   const locale = useLocale()
   const address = studioAddress(locale)
   const mapEmbedUrl = studioMapEmbed(locale)
+  const externalMapUrl = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(address + ", Israel")
 
   if (showContactInfo) {
     return (
@@ -80,16 +82,7 @@ export function LocationMap({ showContactInfo = false }: { showContactInfo?: boo
 
             {/* Right side - Map */}
             <div className="rounded-xl overflow-hidden aspect-square lg:aspect-[4/3]">
-              <iframe
-                src={mapEmbedUrl}
-                width="100%"
-                height="100%"
-                style={{ border: 0 }}
-                allowFullScreen
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                title={a11y("studioMap")}
-              />
+              <ExternalEmbed locale={locale} type="map" src={mapEmbedUrl} externalUrl={externalMapUrl} title={a11y("studioMap")} />
             </div>
           </div>
         </div>
@@ -109,17 +102,8 @@ export function LocationMap({ showContactInfo = false }: { showContactInfo?: boo
             {address}
           </p>
         </div>
-        <div className="rounded-xl overflow-hidden">
-          <iframe
-            src={mapEmbedUrl}
-            width="100%"
-            height="450"
-            style={{ border: 0 }}
-            allowFullScreen
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-            title={a11y("studioMap")}
-          />
+        <div className="rounded-xl overflow-hidden h-[450px]">
+          <ExternalEmbed locale={locale} type="map" src={mapEmbedUrl} externalUrl={externalMapUrl} title={a11y("studioMap")} />
         </div>
       </div>
     </section>

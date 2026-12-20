@@ -1,7 +1,9 @@
-import { useTranslations } from "next-intl"
+import { useLocale, useTranslations } from "next-intl"
+import { ExternalEmbed } from "@/components/external-embed"
 
 export function AboutSeenOn() {
   const t = useTranslations("aboutPage")
+  const locale = useLocale()
 
   return (
     <section className="pt-8 pb-16 lg:pt-12 lg:pb-20 bg-secondary">
@@ -14,16 +16,7 @@ export function AboutSeenOn() {
         </div>
         <div className="max-w-3xl mx-auto">
           <div className="aspect-video rounded-xl overflow-hidden">
-            <iframe
-              width="100%"
-              height="100%"
-              src="https://www.youtube-nocookie.com/embed/_KsJNgBFJPw"
-              title="Concept:Coffee Featured Video"
-              frameBorder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
-              className="w-full h-full"
-            />
+            <ExternalEmbed locale={locale} type="video" src="https://www.youtube-nocookie.com/embed/_KsJNgBFJPw" externalUrl="https://www.youtube.com/watch?v=_KsJNgBFJPw" title={locale === "he" ? "Concept:Coffee בתקשורת" : "Concept:Coffee featured video"} />
           </div>
         </div>
       </div>

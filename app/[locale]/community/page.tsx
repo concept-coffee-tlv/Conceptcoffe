@@ -5,6 +5,7 @@ import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import { getTranslations, setRequestLocale } from "next-intl/server"
+import { Link } from "@/src/i18n/navigation"
 
 export const generateMetadata = pageMetadata("/community")
 
@@ -46,6 +47,7 @@ export default async function CommunityPage({ params }: LocalePageProps) {
                       {t("cta")}
                     </a>
                   </Button>
+                  <p className="mt-3 text-sm text-muted-foreground leading-relaxed">{locale === "he" ? "הצטרפות לקבוצת WhatsApp היא לבחירתכם. בהתאם להגדרות הקבוצה, משתתפים אחרים עשויים לראות את מספר הטלפון, פרופיל או הודעות שלכם. ניתן לעזוב את הקבוצה בכל עת. " : "Joining the WhatsApp group is optional. Other participants may be able to see your phone number, profile or messages depending on group settings. You can leave at any time. "}<Link href="/privacy" className="text-foreground underline underline-offset-4">{locale === "he" ? "מדיניות פרטיות" : "Privacy policy"}</Link></p>
                 </div>
               </div>
 

@@ -1,7 +1,10 @@
 "use client"
 
-import { startTransition, useActionState, useEffect, useState, type FormEvent } from "react"
+import { startTransition, useActionState, useEffect, useRef, useState, type FormEvent } from "react"
 import { track } from "@vercel/analytics"
+import { usePrivacyPreferences } from "@/components/privacy-preferences"
+import { Link } from "@/src/i18n/navigation"
+import { privacyController } from "@/lib/privacy"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
@@ -13,8 +16,11 @@ import type { Locale } from "@/src/i18n/routing"
 const initialFields = { name: "", contact: "", participants: "", date: "", occasion: "", language: "", interest: "" }
 
 export function GroupInquiry({ copy, locale }: { copy: GroupFormCopy; locale: Locale }) {
+  const { analyticsAllowed } = usePrivacyPreferences()
+  const isHebrew = locale === "he"
   const [status, submit, pending] = useActionState(sendGroupInquiry.bind(null, locale), "idle" as InquiryStatus)
   const [fields, setFields] = useState(initialFields)
+  const recordedSent = useRef(false)
   const selections = [
     { name: "occasion", label: copy.occasion, options: copy.occasions },
     { name: "language", label: copy.language, options: copy.languageOptions },
@@ -31,13 +37,19 @@ export function GroupInquiry({ copy, locale }: { copy: GroupFormCopy; locale: Lo
   }
 
   useEffect(() => {
-    if (status === "sent") track("group_inquiry_sent", { locale })
-  }, [locale, status])
+    if (status !== "sent" || recordedSent.current) return
+    recordedSent.current = true
+    if (analyticsAllowed) track("group_inquiry_sent", { locale })
+  }, [analyticsAllowed, locale, status])
 
   return (
     <>
       {status !== "sent" && (
-        <form action={submit} onSubmit={submitInquiry} className="mt-5 grid gap-4">
+        <form action={submit} onSubmit={submitInquiry} className="mt-5 grid gap-4" aria-describedby="inquiry-privacy-notice">
+          <p id="inquiry-privacy-notice" className="text-sm text-muted-foreground leading-relaxed">
+            {isHebrew ? `מסירת הפרטים ל${privacyController.he} היא מרצונכם. שם, אמצעי קשר ותיאור הפנייה נחוצים כדי שנוכל להשיב ולתאם סדנה; פרטי התכנון אינם חובה. הפרטים מועברים באמצעות Formspree לשירותי הדוא״ל וניהול הפניות שלנו לצורך טיפול בפנייה, ולא לצורך הרשמה אוטומטית לדיוור שיווקי. אין לשלוח מספרי כרטיס, מידע רפואי או פרטים רגישים בטופס. ניתן לבקש לעיין במידע ולתקנו באמצעות evan@concept-coffee.com. ` : `Providing information to ${privacyController.en} is voluntary. Your name, contact information and inquiry are needed so we can reply and arrange a workshop; planning details are optional. We use Formspree and our email and inquiry-management services to handle the request, not to automatically subscribe you to marketing. Do not include card numbers, medical information or other sensitive details. You may request access or correction at evan@concept-coffee.com. `}
+            <Link href="/privacy" className="font-medium text-foreground underline underline-offset-4">{isHebrew ? "מדיניות פרטיות" : "Privacy policy"}</Link>
+          </p>
           <label className="grid gap-2 text-sm font-medium">
             {copy.name}
             <Input name="name" autoComplete="name" required maxLength={inquiryLimits.name} value={fields.name} onChange={(event) => setField("name", event.target.value)} />
