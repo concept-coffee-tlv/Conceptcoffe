@@ -91,6 +91,14 @@ export function Footer() {
                   {t("policies")}
                 </Link>
               </li>
+              <li>
+                <Link
+                  href="/accessibility"
+                  className="font-medium text-primary-foreground underline underline-offset-4 hover:text-primary-foreground/80 transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary-foreground"
+                >
+                  {t("accessibilityStatement")}
+                </Link>
+              </li>
             </ul>
           </div>
 

@@ -21,6 +21,10 @@ export const publicPages = {
     en: { title: "Specialty Coffee Workshops in Tel Aviv–Jaffa", description: "Explore Concept:Coffee’s hands-on specialty coffee workshops, private sessions and corporate experiences in Tel Aviv–Jaffa, in English or Hebrew." },
     he: { title: "סדנאות קפה ספיישלטי בתל אביב-יפו", description: "סדנאות קפה מעשיות, מפגשים פרטיים וחוויות לצוותים בסטודיו Concept:Coffee בתל אביב-יפו, בעברית או באנגלית." },
   },
+  "/accessibility": {
+    en: { title: "Accessibility Statement", description: "Learn about website and workshop accessibility at Concept:Coffee, request accommodations, or contact us for accessible booking assistance." },
+    he: { title: "הצהרת נגישות", description: "מידע על נגישות האתר והסדנאות של Concept:Coffee, בקשת התאמות נגישות ויצירת קשר לקבלת סיוע בהזמנה." },
+  },
   "/about": {
     en: { title: "About Our Coffee Studio", description: "Meet Evan Goel, founder of Concept:Coffee, and discover the specialty coffee education studio he built in Jaffa." },
     he: { title: "על הסטודיו לקפה", description: "הכירו את אוון גואל, מייסד Concept:Coffee, ואת הסטודיו שהקים ביפו ללימוד קפה ספיישלטי." },
