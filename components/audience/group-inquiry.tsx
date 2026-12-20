@@ -10,7 +10,7 @@ import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { sendGroupInquiry } from "@/components/audience/group-inquiry-action"
 import type { GroupFormCopy } from "@/lib/audience-content"
-import { inquiryLimits, type InquiryStatus } from "@/lib/group-inquiry"
+import { contactKind, inquiryLimits, marketingConsentCopy, type InquiryStatus } from "@/lib/group-inquiry"
 import type { Locale } from "@/src/i18n/routing"
 
 const initialFields = { name: "", contact: "", participants: "", date: "", occasion: "", language: "", interest: "" }
@@ -21,6 +21,10 @@ export function GroupInquiry({ copy, locale }: { copy: GroupFormCopy; locale: Lo
   const [status, submit, pending] = useActionState(sendGroupInquiry.bind(null, locale), "idle" as InquiryStatus)
   const [fields, setFields] = useState(initialFields)
   const recordedSent = useRef(false)
+  const [marketingChannels, setMarketingChannels] = useState({ email: false, whatsapp: false, sms: false })
+  const marketingCopy = marketingConsentCopy[isHebrew ? "he" : "en"]
+  const kind = contactKind(fields.contact)
+  const availableMarketingChannels = kind === "email" ? (["email"] as const) : kind === "phone" ? (["whatsapp", "sms"] as const) : []
   const selections = [
     { name: "occasion", label: copy.occasion, options: copy.occasions },
     { name: "language", label: copy.language, options: copy.languageOptions },
@@ -28,6 +32,8 @@ export function GroupInquiry({ copy, locale }: { copy: GroupFormCopy; locale: Lo
 
   function setField(name: keyof typeof initialFields, value: string) {
     setFields((previous) => ({ ...previous, [name]: value }))
+    // Moving to a different address or number must not carry a previous consent choice.
+    if (name === "contact") setMarketingChannels({ email: false, whatsapp: false, sms: false })
   }
 
   function submitInquiry(event: FormEvent<HTMLFormElement>) {
@@ -47,7 +53,7 @@ export function GroupInquiry({ copy, locale }: { copy: GroupFormCopy; locale: Lo
       {status !== "sent" && (
         <form action={submit} onSubmit={submitInquiry} className="mt-5 grid gap-4" aria-describedby="inquiry-privacy-notice">
           <p id="inquiry-privacy-notice" className="text-sm text-muted-foreground leading-relaxed">
-            {isHebrew ? `מסירת הפרטים ל${privacyController.he} היא מרצונכם. שם, אמצעי קשר ותיאור הפנייה נחוצים כדי שנוכל להשיב ולתאם סדנה; פרטי התכנון אינם חובה. הפרטים מועברים באמצעות Formspree לשירותי הדוא״ל וניהול הפניות שלנו לצורך טיפול בפנייה, ולא לצורך הרשמה אוטומטית לדיוור שיווקי. אין לשלוח מספרי כרטיס, מידע רפואי או פרטים רגישים בטופס. ניתן לבקש לעיין במידע ולתקנו באמצעות evan@concept-coffee.com. ` : `Providing information to ${privacyController.en} is voluntary. Your name, contact information and inquiry are needed so we can reply and arrange a workshop; planning details are optional. We use Formspree and our email and inquiry-management services to handle the request, not to automatically subscribe you to marketing. Do not include card numbers, medical information or other sensitive details. You may request access or correction at evan@concept-coffee.com. `}
+            {isHebrew ? `מסירת הפרטים ל${privacyController.he} היא מרצונכם. שם, אמצעי קשר ותיאור הפנייה נחוצים כדי שנוכל להשיב ולתאם סדנה; פרטי התכנון אינם חובה. הפרטים מועברים באמצעות Formspree לשירותי הדוא״ל שלנו לצורך טיפול בפנייה, וייתכן שיישמרו או יעובדו בהמשך בשירותי ניהול העסק המפורטים במדיניות הפרטיות (Google Workspace, Supabase ו־ChatGPT). הפנייה אינה הרשמה אוטומטית לדיוור שיווקי. אין לשלוח מספרי כרטיס, מידע רפואי או פרטים רגישים בטופס. ניתן לבקש לעיין במידע ולתקנו באמצעות evan@concept-coffee.com. ` : `Providing information to ${privacyController.en} is voluntary. Your name, contact information and inquiry are needed so we can reply and arrange a workshop; planning details are optional. We use Formspree and our email services to handle your request. Information may subsequently be stored or processed in the business administration services described in the privacy policy (Google Workspace, Supabase and ChatGPT). Sending an inquiry does not automatically subscribe you to marketing. Do not include card numbers, medical information or other sensitive details. You may request access or correction at evan@concept-coffee.com. `}
             <Link href="/privacy" className="font-medium text-foreground underline underline-offset-4">{isHebrew ? "מדיניות פרטיות" : "Privacy policy"}</Link>
           </p>
           <label className="grid gap-2 text-sm font-medium">
@@ -106,6 +112,25 @@ export function GroupInquiry({ copy, locale }: { copy: GroupFormCopy; locale: Lo
               onChange={(event) => setField("interest", event.target.value)}
             />
           </label>
+          {availableMarketingChannels.length > 0 && (
+            <fieldset className="min-w-0 grid gap-3 rounded-md border border-border p-4" aria-describedby="marketing-consent-note">
+              <legend className="px-1 text-sm font-semibold">{marketingCopy.title}</legend>
+              {availableMarketingChannels.map((channel) => (
+                <label key={channel} className="flex items-start gap-3 text-sm leading-relaxed">
+                  <input
+                    name={`marketing_${channel}`}
+                    type="checkbox"
+                    value="yes"
+                    checked={marketingChannels[channel]}
+                    onChange={(event) => setMarketingChannels((previous) => ({ ...previous, [channel]: event.target.checked }))}
+                    className="mt-1 h-4 w-4 flex-shrink-0 accent-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                  />
+                  <span>{marketingCopy[channel]}</span>
+                </label>
+              ))}
+              <p id="marketing-consent-note" className="text-xs text-muted-foreground">{marketingCopy.note}</p>
+            </fieldset>
+          )}
           <label hidden>
             Website
             <input name="website" autoComplete="off" tabIndex={-1} />

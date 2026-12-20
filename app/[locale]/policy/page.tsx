@@ -68,7 +68,7 @@ export default async function PolicyPage({ params }: LocalePageProps) {
 
                   <p>Concept:Coffee is un-responsible for direct damages due to use of our services/products purchased through the site.</p>
 
-                  <p>Online bookings are provided through Monkeybook. See our <Link href="/privacy" className="underline underline-offset-4">privacy policy</Link> for information about personal information and service providers.</p>
+                  <p>Online workshop bookings are provided through Monkeybook and online payments are processed by Grow. Please contact us to discuss other payment arrangements. See our <Link href="/privacy" className="underline underline-offset-4">privacy policy</Link> for information about personal information and service providers.</p>
                 </div>
               </div>
 
