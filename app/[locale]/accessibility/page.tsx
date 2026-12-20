@@ -12,24 +12,32 @@ const copy = {
     title: "Accessibility Statement",
     introduction: "At Concept:Coffee, we believe coffee is better when shared. We want our website, workshops and coffee experiences to be welcoming and accessible to people with disabilities.",
     websiteTitle: "Website accessibility",
-    websiteIntro: "We aim to improve the accessibility of our website in line with Israeli Standard 5568 and the Web Content Accessibility Guidelines (WCAG), level AA. The website already includes accessibility features such as:",
+    websiteIntro: "We work to make our website accessible in accordance with the Equal Rights for Persons with Disabilities Law, 1998, the Accessibility Adjustments for Services Regulations, 2013, and Israeli Standard 5568, level AA. The following accessibility measures are implemented on the site:",
     websiteFeatures: [
       "A skip-to-content link for keyboard and assistive technology users.",
       "Structured page headings and text alternatives for many images.",
       "Hebrew and English pages with the appropriate text direction.",
-      "Controls for playing and pausing the homepage background video.",
+      "Controls for playing and pausing the homepage background video, including respect for the device’s reduced-motion setting.",
+      "An alternative link to the booking service and contact options for assisted booking.",
     ],
-    websiteStatus: "A full accessibility audit has not yet been completed, and we do not claim that all pages and features conform to the standard. We welcome feedback about any barriers.",
+    websiteStatus: "Our target is level AA. Full conformity has not yet been established: selected pages were checked in Chrome in November 2026 using automated WCAG 2.1 A/AA checks and keyboard testing. Other browsers and dedicated screen readers have not been comprehensively verified. We are continuing to review and improve accessibility.",
+    limitationsTitle: "Known limitations and third-party services",
+    limitationsText: "The booking and payment system, embedded Google Maps and other external content are provided by third parties. Their full accessibility has not been independently verified. If you have difficulty obtaining information from these services, contact us directly for the information or an alternative way to receive the service. We will update this statement when we identify significant barriers or temporary accessibility disruptions.",
     bookingTitle: "Accessible booking and assistance",
     bookingText: "Our online booking process uses Monkeybook, a third-party service. If you encounter difficulty with booking, payment, or accessing any information, please contact us directly by phone, WhatsApp or email. We will assist you with an alternative way to access the service.",
     studioTitle: "Studio and workshop accessibility",
     studioLocation: "Studio address",
-    studioStatus: "We are currently confirming the physical accessibility arrangements, including the route from public transport or parking, the entrance, circulation inside the studio and restroom facilities. Please contact us before your visit if you need details about access.",
+    studioArrangements: [
+      "The studio is on the ground floor and the entrance is step-free.",
+      "There is room for wheelchair circulation in the teaching area. The clear entrance width has not yet been measured.",
+      "There is a restroom in the studio, but it is not wheelchair-accessible.",
+      "Details of nearby accessible public parking and the accessible route from public transit are being verified. Contact us for assistance planning your arrival.",
+    ],
     workshopText: "Our workshops can be tailored to participants' needs. Please let us know if you need adjustments to seating, participation, the pace of demonstrations, or the way information is presented. We will discuss suitable arrangements and alternatives with you.",
     offsiteText: "For workshops at other venues, please contact us to discuss the accessibility arrangements for the specific location.",
     contactTitle: "Contact us about accessibility",
     contactName: "Evan Goel — founder and accessibility contact",
-    contactText: "To report an accessibility issue, request an accommodation or ask about access to a workshop, please contact us. If possible, include the relevant page or service and describe what would help you. We will review your request and work with you to find a solution.",
+    contactText: "To report an accessibility issue, request an accommodation or ask about access to a workshop, please contact us. If possible, include the relevant page or service and describe what would help you. We will review your request promptly, provide an alternative way to receive the service as soon as possible, and address reported accessibility barriers within the time required by law.",
     phone: "Phone",
     email: "Email",
     whatsapp: "WhatsApp",
@@ -40,24 +48,32 @@ const copy = {
     title: "הצהרת נגישות",
     introduction: "ב־Concept:Coffee אנחנו מאמינים שקפה טוב יותר כשחולקים אותו. אנו שואפים להציע אתר אינטרנט, סדנאות וחוויות קפה נגישים ומזמינים גם לאנשים עם מוגבלות.",
     websiteTitle: "נגישות אתר האינטרנט",
-    websiteIntro: "אנו שואפים לשפר את נגישות האתר בהתאם לתקן הישראלי ת״י 5568 ולהנחיות הנגישות לתכנים באינטרנט (WCAG), ברמה AA. באתר כבר קיימות התאמות נגישות, ובהן:",
+    websiteIntro: "אנו פועלים להנגשת האתר בהתאם לחוק שוויון זכויות לאנשים עם מוגבלות, התשנ״ח–1998, תקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע״ג–2013, ותקן ישראלי ת״י 5568, ברמה AA. באתר בוצעו בין היתר התאמות הנגישות הבאות:",
     websiteFeatures: [
       "קישור לדילוג לתוכן הראשי עבור משתמשי מקלדת וטכנולוגיות מסייעות.",
       "כותרות מובנות ותיאורים חלופיים לחלק גדול מהתמונות.",
       "דפים בעברית ובאנגלית עם כיוון טקסט מתאים.",
-      "אפשרות להפעלה ולהשהיה של סרטון הרקע בדף הבית.",
+      "אפשרות להפעלה ולהשהיה של סרטון הרקע בדף הבית והתחשבות בהגדרת המכשיר להפחתת תנועה.",
+      "קישור חלופי לשירות ההזמנות ואפשרות ליצירת קשר לקבלת סיוע בהזמנה.",
     ],
-    websiteStatus: "טרם הושלמה בדיקת נגישות מלאה לאתר, ולכן איננו מצהירים שכל הדפים והפונקציות באתר עומדים בתקן. נשמח לקבל משוב על קשיי נגישות.",
+    websiteStatus: "רמת היעד היא AA. עמידה מלאה בתקן טרם אומתה: בנובמבר 2026 נבדקו דפים נבחרים בדפדפן Chrome באמצעות בדיקות אוטומטיות לפי WCAG 2.1 ברמות A ו־AA ובדיקות ניווט במקלדת. דפדפנים אחרים וקוראי מסך ייעודיים טרם נבדקו באופן מקיף. אנו ממשיכים לבדוק ולשפר את הנגישות.",
+    limitationsTitle: "מגבלות ידועות ושירותים של צדדים שלישיים",
+    limitationsText: "מערכת ההזמנות והתשלומים, מפות Google המוטמעות באתר ותכנים חיצוניים נוספים מסופקים על ידי צדדים שלישיים. נגישותם המלאה טרם אומתה בבדיקה עצמאית. אם נתקלתם בקושי בקבלת מידע או שירות באמצעותם, ניתן לפנות אלינו ישירות לקבלת המידע או לקבלת השירות בדרך חלופית. נעדכן הצהרה זו כאשר יתגלו חסמי נגישות משמעותיים או תקלות נגישות זמניות.",
     bookingTitle: "הזמנה נגישה וקבלת סיוע",
     bookingText: "מערכת ההזמנות המקוונת באתר מבוססת על שירות חיצוני של Monkeybook. אם נתקלתם בקושי בהזמנה, בתשלום או בקבלת מידע, ניתן לפנות אלינו ישירות בטלפון, בוואטסאפ או בדוא״ל. נסייע לכם לקבל את השירות בדרך חלופית.",
     studioTitle: "נגישות הסטודיו והסדנאות",
     studioLocation: "כתובת הסטודיו",
-    studioStatus: "אנו בודקים כעת את הסדרי הנגישות הפיזיים, לרבות הדרך מתחנת התחבורה הציבורית או מהחניה, הכניסה, המעברים בסטודיו ומתקני השירותים. אם נדרש לכם מידע על תנאי הגישה, אנא פנו אלינו לפני ההגעה.",
+    studioArrangements: [
+      "הסטודיו נמצא בקומת הקרקע והכניסה אליו ללא מדרגות.",
+      "באזור ההדרכה יש מרחב תנועה לכיסאות גלגלים. רוחב המעבר הפנוי בכניסה טרם נמדד.",
+      "בסטודיו יש בית שימוש שאינו נגיש לכיסאות גלגלים.",
+      "פרטי חניות נגישות ציבוריות בקרבת הסטודיו והדרך הנגישה מתחבורה ציבורית נמצאים בבדיקה. ניתן לפנות אלינו לקבלת סיוע בתכנון ההגעה.",
+    ],
     workshopText: "ניתן להתאים את הסדנאות לצורכי המשתתפים. נשמח לשוחח אתכם על התאמות בישיבה, באופן ההשתתפות, בקצב ההדגמות ובאופן הצגת המידע, ולבחון התאמות וחלופות מתאימות.",
     offsiteText: "לסדנאות המתקיימות במקומות אחרים, ניתן לפנות אלינו לבירור הסדרי הנגישות של המקום הספציפי.",
     contactTitle: "יצירת קשר בנושא נגישות",
     contactName: "אוון גואל — מייסד ואיש הקשר לנושא נגישות",
-    contactText: "לדיווח על בעיית נגישות, לבקשת התאמה או לבירור נגישות לסדנה, ניתן לפנות אלינו. ככל שניתן, ציינו את העמוד או השירות הרלוונטי ואת ההתאמה הנדרשת. נבחן את הפנייה ונפעל למציאת פתרון מתאים.",
+    contactText: "לדיווח על בעיית נגישות, לבקשת התאמה או לבירור נגישות לסדנה, ניתן לפנות אלינו. ככל שניתן, ציינו את העמוד או השירות הרלוונטי ואת ההתאמה הנדרשת. נבחן את הפנייה בהקדם, נספק דרך חלופית לקבלת השירות בהקדם האפשרי, ונפעל לטיפול בליקויי נגישות במסגרת המועדים הקבועים בדין.",
     phone: "טלפון",
     email: "דוא״ל",
     whatsapp: "וואטסאפ",
@@ -97,6 +113,10 @@ export default async function AccessibilityPage({ params }: LocalePageProps) {
             </ul>
             <p>{t.websiteStatus}</p>
           </section>
+          <section aria-labelledby="known-limitations" className="space-y-4">
+            <h2 id="known-limitations" className="font-serif text-2xl md:text-3xl font-bold">{t.limitationsTitle}</h2>
+            <p>{t.limitationsText}</p>
+          </section>
           <section aria-labelledby="accessible-booking" className="space-y-4">
             <h2 id="accessible-booking" className="font-serif text-2xl md:text-3xl font-bold">{t.bookingTitle}</h2>
             <p>{t.bookingText}</p>
@@ -104,12 +124,14 @@ export default async function AccessibilityPage({ params }: LocalePageProps) {
           <section aria-labelledby="studio-accessibility" className="space-y-4">
             <h2 id="studio-accessibility" className="font-serif text-2xl md:text-3xl font-bold">{t.studioTitle}</h2>
             <p><strong>{t.studioLocation}:</strong> {studioAddress(locale)}</p>
-            <p>{t.studioStatus}</p>
+            <ul className="list-disc ps-6 space-y-2">
+              {t.studioArrangements.map((arrangement) => <li key={arrangement}>{arrangement}</li>)}
+            </ul>
             <p>{t.workshopText}</p>
             <p>{t.offsiteText}</p>
           </section>
-          <section aria-labelledby="accessibility-contact" className="rounded-lg bg-secondary border border-border p-6 sm:p-8 space-y-4">
-            <h2 id="accessibility-contact" className="font-serif text-2xl md:text-3xl font-bold">{t.contactTitle}</h2>
+          <section aria-labelledby="accessibility-contact" className="scroll-mt-28 rounded-lg bg-secondary border border-border p-6 sm:p-8 space-y-4">
+            <h2 id="accessibility-contact" className="scroll-mt-28 font-serif text-2xl md:text-3xl font-bold">{t.contactTitle}</h2>
             <p className="font-semibold">{t.contactName}</p>
             <p>{t.contactText}</p>
             <dl className="space-y-3">

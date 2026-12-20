@@ -11,8 +11,8 @@ export const site = {
   whatsapp: "https://wa.me/972584001289",
   showSpecialClasses: false,
   address: {
-    en: { street: "Yonatan Ratosh 2", city: "Tel Aviv–Yafo" },
-    he: { street: "יונתן רטוש 2", city: "תל אביב-יפו" },
+    en: { street: "Nahalat Binyamin 90", city: "Tel Aviv–Yafo" },
+    he: { street: "נחלת בנימין 90", city: "תל אביב-יפו" },
   },
   country: "IL",
 } as const
