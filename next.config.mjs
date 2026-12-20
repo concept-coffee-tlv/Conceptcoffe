@@ -16,10 +16,13 @@ const nextConfig = {
     ]
   },
   async headers() {
-    if (process.env.VERCEL_ENV !== 'preview') return []
     return [{
       source: '/:path*',
-      headers: [{ key: 'X-Robots-Tag', value: 'noindex' }],
+      headers: [
+        { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+        { key: 'X-Content-Type-Options', value: 'nosniff' },
+        ...(process.env.VERCEL_ENV === 'preview' ? [{ key: 'X-Robots-Tag', value: 'noindex' }] : []),
+      ],
     }]
   },
   images: {

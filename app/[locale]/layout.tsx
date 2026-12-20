@@ -1,8 +1,7 @@
 import type React from "react"
 import type { Metadata } from "next"
 import { DM_Sans, Playfair_Display } from "next/font/google"
-import { Analytics } from "@vercel/analytics/next"
-import { SpeedInsights } from "@vercel/speed-insights/next"
+import { PrivacyProvider } from "@/components/privacy-preferences"
 import { notFound } from "next/navigation"
 import { setRequestLocale, getMessages } from "next-intl/server"
 import { hasLocale, NextIntlClientProvider } from "next-intl"
@@ -49,11 +48,11 @@ export default async function LocaleLayout({ children, params }: Props) {
     <html lang={locale} dir={isRTL ? "rtl" : "ltr"}>
       <body className={`${dmSans.className} ${playfair.variable} font-sans antialiased`}>
         <NextIntlClientProvider messages={{ navigation, languageSwitcher, accessibility }}>
-          <SiteStructuredData />
-          {children}
+          <PrivacyProvider locale={locale}>
+            <SiteStructuredData />
+            {children}
+          </PrivacyProvider>
         </NextIntlClientProvider>
-        <Analytics />
-        <SpeedInsights />
       </body>
     </html>
   )

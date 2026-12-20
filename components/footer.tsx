@@ -3,10 +3,12 @@ import Image from "next/image"
 import { Instagram, MapPin, Phone, Mail } from "lucide-react"
 import { useLocale, useTranslations } from "next-intl"
 import { Link } from "@/src/i18n/navigation"
+import { PrivacySettingsButton } from "@/components/privacy-preferences"
 
 export function Footer() {
   const t = useTranslations("footer")
-  const address = studioAddress(useLocale())
+  const locale = useLocale()
+  const address = studioAddress(locale)
 
   return (
     <footer className="bg-primary text-primary-foreground">
@@ -91,6 +93,8 @@ export function Footer() {
                   {t("policies")}
                 </Link>
               </li>
+              <li><Link href="/privacy" className="text-primary-foreground underline underline-offset-4 hover:text-primary-foreground/80">{locale === "he" ? "מדיניות פרטיות" : "Privacy policy"}</Link></li>
+              <li><PrivacySettingsButton locale={locale} className="text-primary-foreground underline underline-offset-4 hover:text-primary-foreground/80" /></li>
               <li>
                 <Link
                   href="/accessibility"

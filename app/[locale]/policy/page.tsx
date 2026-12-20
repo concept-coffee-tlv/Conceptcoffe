@@ -2,6 +2,7 @@ import { pageMetadata, type LocalePageProps } from "@/lib/seo"
 import { setRequestLocale } from "next-intl/server"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
+import { Link } from "@/src/i18n/navigation"
 
 export const generateMetadata = pageMetadata("/policy")
 
@@ -67,7 +68,7 @@ export default async function PolicyPage({ params }: LocalePageProps) {
 
                   <p>Concept:Coffee is un-responsible for direct damages due to use of our services/products purchased through the site.</p>
 
-                  <p>When you book through our website (powered by Wix), we only collect the info we need to confirm your spot and stay in touch—like your name, email, and payment details. Everything is handled securely, and your data stays private. We never share your information with anyone else unless we&#39;re legally required to. Payments are processed through Wix&#39;s secure system, and we don&#39;t store your credit card info.</p>
+                  <p>Online workshop bookings are provided through Monkeybook and online payments are processed by Grow. Please contact us to discuss other payment arrangements. See our <Link href="/privacy" className="underline underline-offset-4">privacy policy</Link> for information about personal information and service providers.</p>
                 </div>
               </div>
 
@@ -117,95 +118,12 @@ export default async function PolicyPage({ params }: LocalePageProps) {
                 </div>
               </div>
 
-              {/* Section 3: Privacy Policy */}
-              <div>
-                <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground mb-2">
-                  Privacy Policy
-                </h2>
-                <p className="text-sm text-muted-foreground mb-6">Last updated: Dec. 1, 2025</p>
-
-                <div className="space-y-6 text-muted-foreground leading-relaxed">
-                  <p>At Concept:Coffee, we respect your privacy. This policy explains what information we collect, how we use it, and how we keep it safe.</p>
-
-                  <div>
-                    <h3 className="font-semibold text-foreground mb-2">Information We Collect</h3>
-                    <p className="mb-2">We may collect the following information when you use our website or contact us:</p>
-                    <ul className="list-disc list-inside space-y-1">
-                      <li>Name</li>
-                      <li>Email address</li>
-                      <li>Phone number</li>
-                      <li>Payment information (processed securely by third-party payment providers; we do not store full card details)</li>
-                      <li>Messages or inquiries you send us</li>
-                      <li>Booking details for workshops</li>
-                      <li>Technical data such as IP address, browser type, and pages visited (for analytics)</li>
-                    </ul>
-                  </div>
-
-                  <div>
-                    <h3 className="font-semibold text-foreground mb-2">How We Use Your Information</h3>
-                    <p className="mb-2">We use the information we collect for:</p>
-                    <ul className="list-disc list-inside space-y-1">
-                      <li>Managing workshop bookings and communication</li>
-                      <li>Processing payments</li>
-                      <li>Responding to questions and support requests</li>
-                      <li>Sending updates about workshops or events (only if you opted in)</li>
-                      <li>Improving our website and services</li>
-                      <li>Fulfilling legal or regulatory requirements</li>
-                    </ul>
-                    <p className="mt-2">We do not sell your information or share it with third parties for marketing purposes.</p>
-                  </div>
-
-                  <div>
-                    <h3 className="font-semibold text-foreground mb-2">Third-Party Services</h3>
-                    <p className="mb-2">We may use trusted external providers to operate our website and bookings, such as:</p>
-                    <ul className="list-disc list-inside space-y-1">
-                      <li>Website hosting services (Wix)</li>
-                      <li>Payment processors (e.g., credit card gateways, Bit)</li>
-                      <li>Analytics tools (e.g., Google Analytics)</li>
-                    </ul>
-                    <p className="mt-2">These services may receive limited information only as necessary to perform their functions.</p>
-                    <p>Information collected through our website may be stored on secure servers located outside of Israel, in accordance with Wix&#39;s data protection practices.</p>
-                  </div>
-
-                  <div>
-                    <h3 className="font-semibold text-foreground mb-2">Data Protection</h3>
-                    <p>We take reasonable steps to protect your personal information from unauthorized access, misuse, or disclosure. While no system is completely secure, we follow industry-standard practices.</p>
-                  </div>
-
-                  <div>
-                    <h3 className="font-semibold text-foreground mb-2">Your Rights</h3>
-                    <p className="mb-2">You may request:</p>
-                    <ul className="list-disc list-inside space-y-1">
-                      <li>Access to the personal information we hold about you</li>
-                      <li>Correction or update of your information</li>
-                      <li>Removal of your information, where applicable under law</li>
-                      <li>To stop receiving marketing updates</li>
-                    </ul>
-                    <p className="mt-2">To submit a request, contact us at: <a href="mailto:evan@concept-coffee.com" className="text-accent hover:underline">evan@concept-coffee.com</a></p>
-                  </div>
-
-                  <div>
-                    <h3 className="font-semibold text-foreground mb-2">Cookies</h3>
-                    <p>Our website may use cookies to improve your browsing experience and to collect anonymous analytics. You can control cookie settings in your browser.</p>
-                  </div>
-
-                  <div>
-                    <h3 className="font-semibold text-foreground mb-2">Minors</h3>
-                    <p>We do not knowingly collect personal information from individuals under the age of 18 without parental consent.</p>
-                  </div>
-
-                  <div>
-                    <h3 className="font-semibold text-foreground mb-2">Changes to This Policy</h3>
-                    <p>We may update this policy from time to time. The latest version will always be available on our website.</p>
-                  </div>
-
-                  <div>
-                    <h3 className="font-semibold text-foreground mb-2">Contact</h3>
-                    <p>For questions about this Privacy Policy, contact us at: <a href="mailto:evan@concept-coffee.com" className="text-accent hover:underline">evan@concept-coffee.com</a></p>
-                  </div>
-                </div>
+              {/* Privacy notice is now on the dedicated bilingual page. */}
+              <div id="privacy-policy" className="space-y-3">
+                <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground">Privacy Policy</h2>
+                <p className="text-muted-foreground">Read our dedicated <Link href="/privacy" className="text-foreground font-medium underline underline-offset-4">Privacy Policy</Link> for information about what we collect, who receives it, your choices and your rights. Available in Hebrew and English.</p>
+                {locale === "he" && <p lang="he" dir="rtl"><Link href="/privacy" className="text-foreground font-medium underline underline-offset-4">למדיניות הפרטיות בעברית</Link></p>}
               </div>
-
             </div>
           </div>
         </section>
