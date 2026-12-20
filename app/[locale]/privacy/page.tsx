@@ -12,59 +12,44 @@ export const generateMetadata = pageMetadata("/privacy")
 const copy = {
   en: {
     title: "Privacy Policy",
-    intro: "This policy explains how Concept:Coffee handles personal information when you visit our website, make an inquiry or booking, attend a workshop, join our community or communicate with us. We aim to collect only the information needed for the stated purposes.",
+    intro: "How Concept:Coffee collects, uses and protects your personal information when you visit our website, contact us, book a workshop or join our community.",
     updated: "Last reviewed: 20 December 2026",
     controller: "Who is responsible for your information",
     controllerText: "The controller of Concept:Coffee’s personal information is",
     contact: "Contact",
     rightsTitle: "Your rights and privacy requests",
     rights: [
-      "Under sections 13 and 14 of the Israeli Privacy Protection Law, you may request access to personal information about you and request correction or deletion of information that is inaccurate, incomplete, unclear or out of date, subject to the law.",
-      "You may ask to remove information where applicable, withdraw consent for optional uses, stop promotional communications and request removal from direct-marketing lists. We may need to retain information for separate lawful purposes such as accounting, legal obligations or disputes.",
-      "Contact us by email or phone to make a request or raise a concern. We may verify your identity with proportionate information to protect your privacy and will respond in accordance with applicable law. You may also contact the Israeli Privacy Protection Authority.",
+      "Under sections 13 and 14 of Israel’s Privacy Protection Law, you may request access to information about you, and correction or deletion of information that is inaccurate, incomplete, unclear or out of date, subject to the law. You may also withdraw optional consent, stop marketing, ask to be removed from direct-marketing lists and request deletion where applicable.",
+      "Contact us by email or phone to exercise these rights. We may verify your identity proportionately and retain information where needed for lawful purposes, including accounting or legal obligations. We will respond in accordance with applicable law. You may also contact the Israeli Privacy Protection Authority.",
     ],
     sections: [
-      { title: "What we collect and why", paragraphs: [
-        "Booking and inquiries: your name, email address or telephone number, workshop or group details, your preferred date, group size, occasion, language, messages and other information you choose to provide. We use these to respond, prepare quotes, schedule and administer workshops, and communicate about your service.",
-        "Transactions: workshop reservations are managed through Monkeybook and online payments are processed by Grow (formerly Meshulam). You may contact Concept:Coffee to arrange another payment method. We process booking confirmations, payment status, transaction references, invoicing details, payer information when needed and refunds. We do not keep full payment card numbers in our own customer records. Please do not send card numbers, passwords, medical details or unnecessary sensitive information in messages or inquiry forms.",
-        "Website and technology: hosting services may process connection information such as IP address, browser and device details, request time and security logs to deliver the site and prevent abuse. If you choose optional analytics, we measure website usage, performance and interactions such as booking-link clicks. These events are not intended to include your name, contact details or inquiry text.",
-        "Community and communications: information you provide when contacting us, joining a community or signing up for updates, including your contact details, preferences and marketing consent or refusal records. We use these to administer the community, reply, and communicate as permitted.",
-        "Workshops and media: we ask for your permission, which may be given verbally, to photograph or film you for agreed purposes and to use the agreed images or videos on our website or social channels. Participation in photography is optional. We do not publish photographs or videos of minors. We may also display publicly posted reviews. Contact us if you wish to withdraw photo permission or request that a review or image be removed or corrected; we will consider your request in accordance with applicable law. We do not operate CCTV at our studio.",
+      { title: "1. Information we collect and why", paragraphs: [
+        "We collect the name, contact details, correspondence, booking and optional workshop planning details you provide. We use them to respond to inquiries, prepare quotes, manage workshops and community activities, provide customer service and administer the business. We retain booking confirmations, payment status, transaction references, invoicing details and refunds for business and accounting purposes.",
+        "Our website providers may process IP addresses, device and browser details, request times and security logs to operate and protect the site. With your permission, optional analytics measure usage, performance and interactions. Marketing preferences and consent or withdrawal records help us respect your choices.",
+        "You are not legally required to provide information simply to browse or make an inquiry. If you do not supply necessary contact, reservation or billing details, we may be unable to respond, provide the service or issue an invoice. Marketing, optional analytics, additional planning details and photography are voluntary. We process information with informed consent where required or other lawful authorization. Please do not send card numbers, passwords, medical details or other unnecessary sensitive information.",
       ]},
-      { title: "Providing information is your choice", paragraphs: [
-        "You are not required by law to provide us with information just to browse the website or send a voluntary inquiry. Some contact and booking details are necessary to answer your request, make a reservation, process a payment or issue a legally required invoice. If you do not provide the necessary information, we may be unable to complete that service. Other planning information, marketing choices, optional analytics and photography participation are voluntary and not a condition of attending a workshop.",
-        "We process personal information for the purposes explained here on the basis of your informed agreement where required, or another authorization under applicable law. We do not treat a request for a quote or booking as automatic agreement to unrelated marketing.",
+      { title: "2. Service providers and data sharing", paragraphs: [
+        "We may share relevant information with providers to deliver our services: Monkeybook manages bookings; Grow (formerly Meshulam) processes online payments; Formspree delivers group inquiries; Google Workspace (including Gmail, Calendar and Sheets) supports communications, scheduling and CRM records; Supabase stores CRM data; Morning supports invoicing and accounting; and Vercel and Contentful support website hosting, optional measurement and content. Authorized accountants and professional advisers may receive information as needed. Other payment methods may be arranged by contacting us. We do not keep full card numbers in our own customer records.",
+        "We use ChatGPT (OpenAI) for administrative tasks such as organizing inquiries, drafting replies and summarizing records. Relevant information may be processed for these purposes. Internal CRM access is restricted to the business owner. When you use WhatsApp, Instagram, maps, videos or external booking and payment pages, those providers may process data under their own policies; community participants may see profile details, numbers or messages depending on settings.",
+        "We do not sell personal information as a business activity. We may disclose information when required by law or to protect rights and security. Some providers process information outside Israel; our primary Supabase database is hosted in the EU. We review relevant transfer arrangements and seek to comply with applicable Israeli privacy and international-transfer requirements.",
       ]},
-      { title: "Who receives information", paragraphs: [
-        "We may share relevant information with providers that help us operate our business, for applicable service and lawful purposes. This includes Vercel (website hosting, infrastructure, optional Web Analytics and Speed Insights), Monkeybook (workshop bookings and confirmations), Grow (online payment processing, transaction and refund information), Formspree (group inquiry delivery), Google Workspace, including Gmail, Calendar and Google Sheets (communications, scheduling and business records), Supabase (customer relationship management and storage), Morning (invoices and accounting), and authorized accounting or professional advisers.",
-        "We also use ChatGPT (OpenAI) to assist with administrative work, such as organizing inquiries and business records, preparing replies and summarizing relevant information. Relevant customer information may be processed through this service for these purposes. Access to our internal customer relationship records is limited to the business owner; providers may process information as needed for the services described here.",
-        "Contentful supplies blog content and images. When you choose to load a map or video, visit an external booking or payment page, or use WhatsApp or Instagram, the relevant provider may receive connection information and process the information you provide under its own policies. Community group participants may be able to see your profile, number or messages, depending on the group's and your settings.",
-        "We may disclose information to comply with applicable law, a valid legal request, or to protect rights and security. We do not sell customer personal information as a business activity. An external provider may have its own purposes and technologies; review its privacy choices before using it.",
+      { title: "3. Cookies and website analytics", paragraphs: [
+        "Essential browser storage remembers language, accessibility and privacy preferences. Vercel Web Analytics and Speed Insights are optional and off unless you enable them. You can change your choice using Privacy settings below or in the footer; declining does not prevent browsing or booking.",
+        "Maps, embedded videos and the Monkeybook booking form load when you choose to open them. External providers may use cookies or their own analytics or advertising tracking; your website analytics choice does not control their services. Review their privacy options before using them.",
       ]},
-      { title: "Cookies, browser storage and optional measurements", paragraphs: [
-        "Essential browser technologies may be used to remember your language, accessibility and privacy preferences or keep the website and booking services functioning. Accessibility and privacy preferences are stored locally in your browser when available.",
-        "Our optional measurement tools are Vercel Web Analytics and Speed Insights. Vercel describes Web Analytics as cookie-free, with a daily request-derived identifier, and Speed Insights as measuring page performance without reconstructing individual browsing sessions. We offer a choice to enable these measurements or continue without them; the website and booking links work either way.",
-        "Maps, embedded videos and the Monkeybook booking form are loaded when you choose to open them. External providers may use their own cookies, device identifiers or analytics and have separate settings. Your website measurement choice does not control external providers after you choose to connect to them. We do not currently configure an advertising pixel on the Concept:Coffee website or in our Monkeybook account. External booking and payment providers may operate their own tracking technologies, including for advertising, under their respective policies.",
-        "Use Privacy settings below or in the website footer to change your optional measurement choice. You can also manage cookies and local storage in your browser. Refusing optional measurement does not prevent you from visiting the site or booking.",
+      { title: "4. Marketing and community updates", paragraphs: [
+        "We may send occasional offers and workshop or event updates by email, WhatsApp or SMS only where permitted by applicable law, such as with valid prior consent or where all requirements of a statutory exception are met. We treat marketing consent as separate from booking and record affirmative choices by channel. A booking or inquiry alone is not marketing consent.",
+        "You can stop promotional messages at any time, free of charge, using an unsubscribe option, replying where applicable or contacting us. You can also leave an optional community group. Necessary booking, payment and service communications are separate.",
       ]},
-      { title: "Promotional messages and community updates", paragraphs: [
-        "We may use contact details for occasional workshop offers, events or updates, including invitations to past customers, only where permitted by applicable law (for example, with valid prior consent or where all requirements of a statutory exception are met). An optional marketing choice on our group inquiry form is separate from submission of the inquiry. We record the wording, date, source and contact method of an affirmative choice. Service messages about a booking, inquiry, payment or cancellation are separate from promotion.",
-        "You can refuse or stop promotional messages at any time at no charge, using the unsubscribe option, replying to the message where applicable, contacting us directly or leaving an optional group. Opting out of marketing does not affect necessary service communication. You may also request removal from direct-marketing lists under applicable law.",
+      { title: "5. Workshop photography and children", paragraphs: [
+        "We ask your permission before photographing or filming you for agreed purposes, including use on our website or social media. Permission may be verbal and participation is optional. You may withdraw permission or request removal. We may display publicly posted reviews and will consider requests to correct or remove them under applicable law. We do not operate CCTV or publish photos or videos of minors.",
+        "Bookings and inquiries are intended for adults or a parent or guardian acting for a minor. We do not routinely request information directly from children. Please contact us if you believe a child’s information was collected without appropriate permission.",
       ]},
-      { title: "International processing", paragraphs: [
-        "Some website, communications, booking and administrative providers may process or store information outside Israel. Such transfers must comply with applicable Israeli privacy and international-transfer rules; we review the relevant arrangements with providers and seek to limit information to what the service requires. Foreign laws may differ from Israeli law.",
+      { title: "6. Retention and security", paragraphs: [
+        "We keep information while needed for business operations, customer service, accounting, tax, security, legal rights or other lawful purposes. We periodically review information that is no longer necessary; minimal opt-out records may be kept to respect your preferences. We use restricted access and appropriate technical and organizational safeguards, but no system is completely secure.",
       ]},
-      { title: "How long information is kept", paragraphs: [
-        "Retention depends on the type of information, the purposes for which it is processed and applicable legal obligations. Booking and inquiry history, correspondence and transaction records may be retained as needed for business administration, customer service, accounting and tax recordkeeping, legal rights or disputes, security and lawful communications. We periodically review whether information still needs to be retained in accordance with applicable law. Minimal opt-out records may be retained to avoid sending unwanted marketing.",
-      ]},
-      { title: "Security", paragraphs: [
-        "We aim to protect personal information through appropriate technical and organizational safeguards and restricted access, in accordance with applicable requirements. No system is completely secure. Please do not send sensitive information through ordinary email or messaging unless we have agreed an appropriate way to receive it.",
-      ]},
-      { title: "Children and workshop participants", paragraphs: [
-        "Our website booking and inquiry services are intended for adults or a parent or guardian acting for a minor. We do not routinely request information directly from children. If a parent or guardian believes we have collected a child's information without appropriate permission, please contact us. We do not publish photographs or videos of minors.",
-      ]},
-      { title: "Updates to this policy", paragraphs: [
-        "We will update this page when our services, providers or practices change and give notice or request a new choice where required. The most recent version is available on this website.",
+      { title: "7. Changes to this policy", paragraphs: [
+        "We will update this policy when our practices change and provide notice or request a new choice where required by law. The current version is available on this website.",
       ]},
     ],
     settings: "Manage optional website measurement",
@@ -73,59 +58,44 @@ const copy = {
   },
   he: {
     title: "מדיניות פרטיות",
-    intro: "מדיניות זו מסבירה כיצד Concept:Coffee מטפלת במידע אישי בעת ביקור באתר, שליחת פנייה, ביצוע הזמנה, השתתפות בסדנה, הצטרפות לקהילה או יצירת קשר איתנו. אנו שואפים לאסוף רק את המידע הנחוץ למטרות המפורטות.",
+    intro: "כיצד Concept:Coffee אוספת מידע אישי, משתמשת בו ומגינה עליו בעת ביקור באתר, יצירת קשר, הזמנת סדנה או הצטרפות לקהילה.",
     updated: "עדכון אחרון: 20 בדצמבר 2026",
     controller: "בעל השליטה במידע ופרטי קשר",
     controllerText: "בעל השליטה במידע האישי של Concept:Coffee הוא",
     contact: "יצירת קשר",
     rightsTitle: "זכויותיכם ופניות בנושא פרטיות",
     rights: [
-      "לפי סעיפים 13 ו־14 לחוק הגנת הפרטיות, ניתן לבקש לעיין במידע אישי על אודותיכם ולבקש לתקן או למחוק מידע שאינו נכון, שלם, ברור או מעודכן, בכפוף להוראות הדין.",
-      "ניתן לבקש מחיקה במקרים שבהם הדין מאפשר זאת, לחזור מהסכמה לשימושים שאינם חובה, להפסיק קבלת פרסומות ולבקש הסרה ממאגרי דיוור ישיר. ייתכן שעלינו לשמור מידע למטרות חוקיות אחרות, למשל ניהול חשבונות, חובות לפי דין או בירור מחלוקות.",
-      "להגשת בקשה או להעלאת חשש בנושא פרטיות ניתן לפנות בדוא״ל או בטלפון. ייתכן שנידרש לאמת את זהות הפונה באופן מידתי כדי להגן על המידע. נשיב בהתאם להוראות הדין. ניתן גם לפנות לרשות להגנת הפרטיות.",
+      "לפי סעיפים 13 ו־14 לחוק הגנת הפרטיות, ניתן לבקש לעיין במידע אישי על אודותיכם ולתקן או למחוק מידע שאינו נכון, שלם, ברור או מעודכן, בכפוף לדין. ניתן גם לחזור מהסכמה לשימושים אופציונליים, להפסיק דיוור שיווקי, לבקש הסרה ממאגרי דיוור ישיר ולבקש מחיקה במקרים המתאימים.",
+      "למימוש זכויות אלו ניתן לפנות אלינו בדוא״ל או בטלפון. ייתכן שנאמת את זהות הפונה באופן מידתי ונשמור מידע הנחוץ למטרות חוקיות, לרבות הנהלת חשבונות או חובות לפי דין. נשיב בהתאם לדין. ניתן גם לפנות לרשות להגנת הפרטיות.",
     ],
     sections: [
-      { title: "איזה מידע נאסף ולשם מה", paragraphs: [
-        "פניות והזמנות: שם, כתובת דוא״ל או מספר טלפון, פרטי הסדנה או הקבוצה, תאריך מועדף, מספר משתתפים, סוג האירוע, שפה, תוכן הפנייה ומידע נוסף שתבחרו למסור. המידע משמש למענה, הצעות מחיר, תיאום וניהול הסדנאות ותקשורת הנוגעת לשירות.",
-        "עסקאות: הזמנות לסדנאות מנוהלות באמצעות Monkeybook, ותשלומים מקוונים נסלקים באמצעות Grow (לשעבר משולם). ניתן לפנות אל Concept:Coffee לתיאום אמצעי תשלום חלופי. אנו מעבדים אישורי הזמנה, סטטוס תשלום, אסמכתאות לעסקה, פרטי חשבוניות, פרטי משלם לפי הצורך והחזרים. איננו שומרים מספרי כרטיסי אשראי מלאים ברשומות הלקוחות שלנו. אין לשלוח מספרי כרטיסים, סיסמאות, מידע רפואי או מידע רגיש שאינו נחוץ בהודעות או בטופסי פנייה.",
-        "אתר וטכנולוגיה: שירותי האחסון עשויים לעבד נתוני חיבור, כגון כתובת IP, סוג מכשיר ודפדפן, מועד הבקשה ויומני אבטחה לצורך הפעלת האתר ומניעת שימוש לרעה. אם תבחרו לאפשר מדידה אופציונלית, נמדוד שימוש באתר, ביצועים ופעולות כגון לחיצה על קישור להזמנה; מדידות אלה אינן מיועדות לכלול שם, פרטי קשר או תוכן פנייה.",
-        "קהילה ותקשורת: פרטים שתמסרו בעת יצירת קשר, הצטרפות לקהילה או הרשמה לעדכונים, לרבות פרטי קשר, העדפות ותיעוד הסכמות או סירוב לקבלת דיוור. המידע משמש לניהול הקהילה, למענה ולתקשורת המותרת לפי דין.",
-        "סדנאות ותיעוד: אנו מבקשים את הסכמתכם, שניתן לתת בעל פה, לצלם אתכם למטרות המוסכמות ולהשתמש בתמונות או בסרטונים המוסכמים באתר או ברשתות החברתיות. השתתפות בצילום היא לבחירתכם. איננו מפרסמים תמונות או סרטונים של קטינים. ייתכן שנציג ביקורות שפורסמו בפומבי. ניתן לפנות אלינו כדי לחזור מהסכמה לצילום או לבקש הסרה או תיקון של תמונה או ביקורת; נבחן את הבקשה בהתאם לדין. בסטודיו שלנו אין מצלמות אבטחה.",
+      { title: "1. איזה מידע נאסף ולשם מה", paragraphs: [
+        "אנו אוספים את השם, פרטי הקשר, ההתכתבויות, פרטי ההזמנה ופרטי תכנון הסדנה שתבחרו למסור. המידע משמש למענה לפניות, הכנת הצעות מחיר, ניהול סדנאות ופעילות הקהילה, שירות לקוחות וניהול העסק. אנו שומרים אישורי הזמנות, סטטוס תשלום, אסמכתאות לעסקאות, פרטי חשבוניות והחזרים לצורכי העסק והנהלת חשבונות.",
+        "ספקי האתר עשויים לעבד כתובות IP, פרטי מכשיר ודפדפן, מועדי בקשות ויומני אבטחה לצורך תפעול האתר והגנה עליו. בהסכמתכם, מדידה אופציונלית משמשת להבנת השימוש, ביצועי האתר ופעולות בו. העדפות שיווק ותיעוד הסכמות או ביטולן מסייעים לנו לכבד את בחירותיכם.",
+        "אין חובה חוקית למסור מידע לצורך גלישה או שליחת פנייה מרצון. ללא פרטי קשר, הזמנה או חיוב נחוצים, ייתכן שלא נוכל להשיב, לספק את השירות או להוציא חשבונית. דיוור שיווקי, מדידה אופציונלית, פרטי תכנון נוספים וצילום הם לבחירתכם. עיבוד מידע נעשה בהסכמה מדעת כאשר היא נדרשת או מכוח הסמכה אחרת בדין. אין לשלוח מספרי כרטיסים, סיסמאות, מידע רפואי או מידע רגיש אחר שאינו נחוץ.",
       ]},
-      { title: "מסירת מידע נתונה לבחירתכם", paragraphs: [
-        "אין חובה חוקית למסור לנו מידע לצורך גלישה או פנייה מרצון. פרטי קשר והזמנה מסוימים נחוצים כדי לענות לפנייה, לבצע הזמנה או תשלום ולהוציא חשבונית הנדרשת לפי דין. ללא הפרטים הנחוצים ייתכן שלא נוכל לספק את השירות המבוקש. פרטי תכנון נוספים, דיוור שיווקי, מדידה אופציונלית והשתתפות בצילום הם לבחירתכם ואינם תנאי להשתתפות בסדנה.",
-        "עיבוד המידע נעשה למטרות המפורטות כאן, על בסיס הסכמה מדעת כאשר היא נדרשת או מכוח הסמכה אחרת בדין החל. שליחת פנייה או הזמנה אינה כשלעצמה הסכמה לשיווק שאינו קשור לשירות.",
+      { title: "2. ספקי שירות ומסירת מידע", paragraphs: [
+        "מידע רלוונטי עשוי להימסר לספקים לצורך מתן השירות: Monkeybook לניהול הזמנות; Grow (לשעבר משולם) לסליקת תשלומים מקוונים; Formspree להעברת פניות קבוצתיות; Google Workspace (לרבות Gmail, יומן ו־Sheets) לתקשורת, תיאום וניהול קשרי לקוחות; Supabase לאחסון רשומות לקוחות; Morning לחשבוניות והנהלת חשבונות; ו־Vercel ו־Contentful לאחסון האתר, מדידה אופציונלית ותוכן. מידע עשוי להימסר גם לרואי חשבון וליועצים מקצועיים מורשים לפי הצורך. ניתן לפנות אלינו לתיאום אמצעי תשלום אחר. איננו שומרים מספרי כרטיסי אשראי מלאים ברשומות הלקוחות שלנו.",
+        "אנו נעזרים ב־ChatGPT (OpenAI) לניהול עסקי, כגון ארגון פניות, ניסוח תשובות וסיכום רשומות. מידע רלוונטי עשוי להיות מעובד לצורך מטרות אלו. הגישה לרשומות הפנימיות של ניהול קשרי הלקוחות מוגבלת לבעל העסק. בעת שימוש ב־WhatsApp, Instagram, מפות, סרטונים ואתרי הזמנות ותשלום חיצוניים, ספקיהם עשויים לעבד מידע לפי המדיניות שלהם. חברי קהילה עשויים לראות פרטי פרופיל, מספרי טלפון או הודעות בהתאם להגדרות.",
+        "איננו מוכרים מידע אישי כפעילות עסקית. ייתכן שנמסור מידע מכוח הדין או להגן על זכויות ואבטחה. חלק מהספקים מעבדים מידע מחוץ לישראל; מאגר Supabase הראשי שלנו מתארח באיחוד האירופי. אנו בוחנים את ההסדרים הרלוונטיים להעברת מידע ושואפים לעמוד בדיני הפרטיות והעברת המידע החלים בישראל.",
       ]},
-      { title: "למי המידע עשוי להימסר", paragraphs: [
-        "ניתן למסור מידע רלוונטי לספקים המסייעים בהפעלת העסק, לצורך השירות והמטרות המותרות לפי דין. בכלל זה Vercel (אחסון האתר, תשתית, מדידת שימוש וביצועים אופציונלית), Monkeybook (הזמנת סדנאות ואישורים), Grow (סליקת תשלומים מקוונים, פרטי עסקאות והחזרים), Formspree (העברת פניות קבוצתיות), Google Workspace לרבות Gmail, יומן Google ו־Google Sheets (תקשורת, תיאום וניהול רשומות עסקיות), Supabase (ניהול קשרי לקוחות ואחסון מידע), Morning (חשבוניות והנהלת חשבונות) ויועצים מקצועיים או חשבונאיים מורשים.",
-        "אנו נעזרים גם ב־ChatGPT (OpenAI) לצורך ניהול עסקי, למשל ארגון פניות ורשומות עסקיות, הכנת תשובות וסיכום מידע רלוונטי. מידע רלוונטי של לקוחות עשוי להיות מעובד באמצעות שירות זה למטרות אלו. הגישה לרשומות הפנימיות לניהול קשרי לקוחות מוגבלת לבעל העסק; ספקים עשויים לעבד מידע ככל שנדרש לצורך השירותים המתוארים כאן.",
-        "Contentful מספקת תכני בלוג ותמונות. אם תבחרו לטעון מפה או סרטון, לפתוח אתר הזמנות או תשלום חיצוני או להשתמש ב־WhatsApp או Instagram, הספק הרלוונטי עשוי לקבל נתוני חיבור ולעבד את המידע שתמסרו בהתאם למדיניות שלו. חברי קבוצות קהילה עשויים לראות את הפרופיל, מספר הטלפון או ההודעות שלכם, לפי הגדרות הקבוצה והגדרותיכם.",
-        "ייתכן שנמסור מידע כאשר הדבר נדרש לפי דין, בעקבות דרישה חוקית תקפה או לצורך הגנה על זכויות ואבטחה. איננו מוכרים מידע אישי של לקוחות כפעילות עסקית. לספק חיצוני עשויות להיות מטרות וטכנולוגיות משלו; מומלץ לעיין בהגדרות הפרטיות שלו לפני השימוש בו.",
+      { title: "3. עוגיות ומדידת שימוש באתר", paragraphs: [
+        "אחסון חיוני בדפדפן משמש לשמירת העדפות שפה, נגישות ופרטיות. Vercel Web Analytics ו־Speed Insights הם כלי מדידה אופציונליים, הכבויים עד שתאשרו את הפעלתם. ניתן לשנות את הבחירה בהגדרות הפרטיות שלהלן או בתחתית האתר; סירוב אינו מונע גלישה או הזמנה.",
+        "מפות, סרטונים מוטמעים וטופס ההזמנה של Monkeybook נטענים לפי בחירתכם. ספקים חיצוניים עשויים להשתמש בעוגיות או בכלי מדידה ומעקב פרסומי משלהם. בחירת המדידה באתר אינה שולטת בשירותיהם. מומלץ לבדוק את אפשרויות הפרטיות שלהם לפני השימוש.",
       ]},
-      { title: "עוגיות, אחסון בדפדפן ומדידה אופציונלית", paragraphs: [
-        "ניתן להשתמש באמצעים חיוניים בדפדפן לשמירת שפה, העדפות נגישות ופרטיות, ולהפעלת האתר ושירותי ההזמנות. העדפות נגישות ופרטיות נשמרות מקומית בדפדפן כאשר הדבר מתאפשר.",
-        "כלי המדידה האופציונליים שלנו הם Vercel Web Analytics ו־Speed Insights. לפי Vercel, כלי מדידת השימוש פועל ללא עוגיות באמצעות מזהה יומי הנגזר מהבקשה, וכלי מדידת הביצועים אינו משחזר רצף גלישה של אדם מסוים. תוכלו לאפשר מדידה או להמשיך בלעדיה; האתר וקישורי ההזמנה זמינים בכל מקרה.",
-        "מפות, סרטונים מוטמעים וטופס Monkeybook נטענים לפי בחירתכם. ספקים חיצוניים עשויים להשתמש בעוגיות, מזהי מכשירים או כלי מדידה משלהם ובהגדרות נפרדות. בחירת המדידה באתר אינה שולטת בספקים חיצוניים לאחר שתבחרו להתחבר אליהם. איננו מגדירים כעת פיקסל פרסומי באתר Concept:Coffee או בחשבון Monkeybook שלנו. ספקי ההזמנות והתשלומים החיצוניים עשויים להפעיל טכנולוגיות מעקב משלהם, לרבות לצורכי פרסום, לפי המדיניות שלהם.",
-        "באפשרותכם לשנות את בחירת המדידה באמצעות הגדרות הפרטיות שלהלן או בתחתית האתר. ניתן לנהל עוגיות ואחסון גם בהגדרות הדפדפן. סירוב למדידה אופציונלית אינו מונע גלישה או הזמנה.",
+      { title: "4. דיוור שיווקי ועדכוני קהילה", paragraphs: [
+        "ייתכן שנשלח הצעות ועדכונים מזדמנים על סדנאות ואירועים בדוא״ל, ב־WhatsApp או ב־SMS, רק ככל שמותר לפי דין, למשל בהסכמה תקפה מראש או בהתקיים מלוא התנאים של חריג הקבוע בדין. ההסכמה לשיווק נפרדת מההזמנה, ואנו מתעדים הסכמות חיוביות לפי אמצעי הקשר. הזמנה או פנייה כשלעצמה אינה הסכמה לשיווק.",
+        "ניתן להפסיק קבלת פרסומות בכל עת ללא תשלום, באמצעות אפשרות ההסרה, מענה להודעה במקרים המתאימים או פנייה אלינו. ניתן גם לעזוב קבוצת קהילה שאינה חובה. הודעות שירות נחוצות על הזמנה ותשלום נפרדות מדיוור שיווקי.",
       ]},
-      { title: "דיוור שיווקי ועדכוני קהילה", paragraphs: [
-        "ייתכן שנשתמש בפרטי קשר לצורך הצעות סדנאות, אירועים ועדכונים מזדמנים, לרבות פניות ללקוחות עבר, רק ככל שמותר לפי הדין החל (לדוגמה, לאחר הסכמה תקפה מראש או בהתקיים מלוא התנאים של חריג הקבוע בדין). הבחירה האופציונלית לקבלת דיוור שיווקי בטופס הפנייה הקבוצתית נפרדת משליחת הפנייה. אנו מתעדים את נוסח ההסכמה, מועד מסירתה, המקור ואמצעי הקשר בעת בחירה חיובית. הודעות שירות בנוגע להזמנה, לפנייה, לתשלום או לביטול נפרדות מדיוור שיווקי.",
-        "ניתן לסרב לקבל דיוור שיווקי או להפסיקו בכל עת ללא תשלום, באמצעות אפשרות הסרה, מענה להודעה במקרים המתאימים, פנייה ישירה אלינו או עזיבת קבוצה שאינה חובה. הסרה מדיוור אינה פוגעת בקבלת הודעות נחוצות לשירות. ניתן גם לבקש הסרה ממאגרי דיוור ישיר בהתאם לדין.",
+      { title: "5. צילום בסדנאות וקטינים", paragraphs: [
+        "אנו מבקשים את הסכמתכם לפני צילום למטרות מוסכמות, לרבות שימוש באתר או ברשתות החברתיות. ההסכמה יכולה להינתן בעל פה וההשתתפות בצילום נתונה לבחירתכם. ניתן לחזור מההסכמה או לבקש הסרה. ייתכן שנציג ביקורות שפורסמו בפומבי ונבחן בקשות לתיקונן או להסרתן בהתאם לדין. אין בסטודיו מצלמות אבטחה ואיננו מפרסמים תמונות או סרטונים של קטינים.",
+        "שירותי ההזמנה והפנייה מיועדים לבגירים או להורה או אפוטרופוס הפועל עבור קטין. איננו מבקשים מידע ישירות מילדים באופן שגרתי. אנא פנו אלינו אם לדעתכם נאסף מידע על ילד ללא הרשאה מתאימה.",
       ]},
-      { title: "עיבוד מידע מחוץ לישראל", paragraphs: [
-        "חלק מספקי האתר, התקשורת, ההזמנות והניהול עשויים לעבד או לשמור מידע מחוץ לישראל. על העברות אלו לעמוד בדיני הפרטיות ובהוראות העברת המידע החלים בישראל; אנו בוחנים את ההסדרים עם הספקים ושואפים להגביל את המידע לדרוש לשירות. דיני המדינות הזרות עשויים להיות שונים מהדין הישראלי.",
+      { title: "6. שמירת המידע ואבטחתו", paragraphs: [
+        "אנו שומרים מידע כל עוד הוא נחוץ לניהול העסק, שירות לקוחות, חשבונאות, מס, אבטחה, הגנה על זכויות משפטיות או מטרות חוקיות אחרות. אנו בוחנים מעת לעת מידע שאינו נחוץ עוד; ניתן לשמור תיעוד סירוב מינימלי כדי לכבד את בחירותיכם. אנו מגבילים גישה ונוקטים אמצעים טכניים וארגוניים מתאימים, אך אין מערכת המאובטחת לחלוטין.",
       ]},
-      { title: "שמירת המידע", paragraphs: [
-        "משך שמירת המידע תלוי בסוג המידע, במטרות העיבוד ובחובות החלות לפי דין. היסטוריית הזמנות ופניות, התכתבויות ורשומות עסקאות עשויות להישמר לפי הצורך לצורכי ניהול עסקי, שירות לקוחות, ניהול חשבונות ומס, הגנה על זכויות משפטיות או טיפול במחלוקות, אבטחה ותקשורת המותרת לפי דין. אנו בוחנים מעת לעת אם עדיין נדרש לשמור את המידע, בהתאם לדין החל. ייתכן שנשמור תיעוד סירוב מינימלי כדי להימנע ממשלוח דיוור שאינו רצוי.",
-      ]},
-      { title: "אבטחת מידע", paragraphs: [
-        "אנו שואפים להגן על המידע האישי באמצעות אמצעים טכניים וארגוניים מתאימים והגבלת גישה, בהתאם לדרישות החלות. אין מערכת המאובטחת לחלוטין. אין לשלוח מידע רגיש בדוא״ל רגיל או בהודעות, אלא לאחר שתואמה דרך מתאימה למסירתו.",
-      ]},
-      { title: "קטינים ומשתתפים בסדנאות", paragraphs: [
-        "שירותי ההזמנה והפנייה באתר מיועדים לבגירים או להורה או אפוטרופוס הפועל עבור קטין. איננו מבקשים באופן שגרתי מידע ישירות מילדים. הורה או אפוטרופוס הסבור שנאסף מידע על ילדו ללא הרשאה מתאימה מוזמן לפנות אלינו. איננו מפרסמים תמונות או סרטונים של קטינים.",
-      ]},
-      { title: "עדכונים למדיניות זו", paragraphs: [
-        "נעדכן עמוד זה בעקבות שינויים בשירותים, בספקים או בדרכי הטיפול במידע, ונמסור הודעה או נבקש הסכמה מחודשת לפי הצורך ובהתאם לדין. הנוסח העדכני זמין באתר.",
+      { title: "7. עדכונים למדיניות", paragraphs: [
+        "נעדכן מדיניות זו כאשר דרכי הטיפול במידע משתנות, ונמסור הודעה או נבקש בחירה מחודשת לפי דרישות הדין. הנוסח העדכני זמין באתר.",
       ]},
     ],
     settings: "ניהול בחירת המדידה באתר",
