@@ -16,9 +16,13 @@ export function HeroVideo({ playLabel, pauseLabel }: { playLabel: string; pauseL
       if (event.matches) element?.pause()
     }
 
-    if (!preference.matches) void element.play().catch(() => {})
+    const root = document.documentElement
+    const reduceMotion = () => preference.matches || root.dataset.ccMotion === "true"
+    if (!reduceMotion()) void element.play().catch(() => {})
+    const observer = new MutationObserver(() => { if (reduceMotion()) element.pause() })
+    observer.observe(root, { attributes: true, attributeFilter: ["data-cc-motion"] })
     preference.addEventListener("change", pauseForPreference)
-    return () => preference.removeEventListener("change", pauseForPreference)
+    return () => { observer.disconnect(); preference.removeEventListener("change", pauseForPreference) }
   }, [])
 
   function togglePlayback() {

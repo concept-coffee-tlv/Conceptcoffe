@@ -66,8 +66,8 @@ export default async function CorporatePage({ params }: LocalePageProps) {
               <div className="grid grid-cols-2 gap-4">
                 <div className="rounded-xl overflow-hidden">
                   <video
-                    autoPlay
-                    loop
+                    controls
+                    preload="metadata"
                     muted
                     playsInline
                     className="w-full h-full object-cover"
@@ -77,8 +77,8 @@ export default async function CorporatePage({ params }: LocalePageProps) {
                 </div>
                 <div className="rounded-xl overflow-hidden">
                   <video
-                    autoPlay
-                    loop
+                    controls
+                    preload="metadata"
                     muted
                     playsInline
                     className="w-full h-full object-cover"

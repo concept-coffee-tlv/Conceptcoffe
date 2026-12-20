@@ -9,6 +9,7 @@ import { Button } from "@/components/ui/button"
 import type { Locale } from "@/src/i18n/routing"
 import { LanguageSwitcher } from "@/components/language-switcher"
 import { site } from "@/lib/site"
+import { AccessibilityPreferences } from "@/components/accessibility-preferences"
 
 export function Header({ localizedPaths }: { localizedPaths?: Record<Locale, string> }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
@@ -38,8 +39,8 @@ export function Header({ localizedPaths }: { localizedPaths?: Record<Locale, str
       >
         {a11y("skipToContent")}
       </a>
-      <nav className="flex items-center justify-between px-6 py-4 lg:px-12">
-        <Link href="/" className="flex items-center">
+      <nav className="cc-site-navigation flex items-center justify-between gap-3 px-4 sm:px-6 py-4 lg:px-8">
+        <Link href="/" className="flex items-center shrink-0 me-4">
           <Image
             src="/conceptcoffeelogo.png"
             alt="concept:coffee"
@@ -52,7 +53,7 @@ export function Header({ localizedPaths }: { localizedPaths?: Record<Locale, str
         </Link>
 
         {/* Desktop navigation */}
-        <div className="hidden lg:flex lg:items-center lg:gap-8">
+        <div className="cc-desktop-navigation hidden xl:flex xl:items-center xl:gap-5 2xl:gap-8">
           {navigation.map((item) => (
             <Link
               key={item.name}
@@ -69,7 +70,7 @@ export function Header({ localizedPaths }: { localizedPaths?: Record<Locale, str
         </div>
 
         {/* Mobile menu button */}
-        <div className="flex items-center gap-2 lg:hidden">
+        <div className="cc-mobile-navigation flex items-center gap-2 xl:hidden ms-auto">
           <LanguageSwitcher localizedPaths={localizedPaths} />
           <button
             id="mobile-menu-toggle"
@@ -87,10 +88,11 @@ export function Header({ localizedPaths }: { localizedPaths?: Record<Locale, str
             )}
           </button>
         </div>
+        <AccessibilityPreferences />
       </nav>
 
       {/* Mobile menu */}
-      <div id="mobile-navigation" hidden={!mobileMenuOpen} className="lg:hidden bg-background border-b border-border">
+      <div id="mobile-navigation" hidden={!mobileMenuOpen} className="cc-mobile-menu xl:hidden bg-background border-b border-border max-h-[calc(100dvh-6rem)] overflow-y-auto">
         <div className="px-6 py-4 space-y-4">
           {navigation.map((item) => (
             <Link
