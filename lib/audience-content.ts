@@ -1,11 +1,11 @@
 export const visitorCopy = {
   en: {
     title: "Coffee experiences in Tel Aviv–Jaffa",
-    intro: "Take a coffee break in Jaffa and learn what goes into the cup. At Concept:Coffee, founder Evan Goel leads hands-on specialty coffee workshops for curious beginners, home brewers and anyone who wants to taste something new.",
+    intro: "Take a coffee break in the heart of Tel Aviv and learn what goes into the cup. At Concept:Coffee, founder Evan Goel leads hands-on specialty coffee workshops for curious beginners, home brewers and anyone who wants to taste something new.",
     workshops: "Explore Our Workshops",
     ask: "Ask About a Private Experience",
     inquiry: "Hi Evan, I’m visiting Tel Aviv–Jaffa and would like to ask about a private coffee workshop.",
-    photo: "The Concept:Coffee workshop studio in Jaffa",
+    photo: "The Concept:Coffee workshop studio",
     optionsTitle: "Find a workshop that fits your visit",
     options: {
       tasting: "Taste different coffees side by side and discover how origin, processing and roasting shape the flavors you notice.",
@@ -28,11 +28,11 @@ export const visitorCopy = {
   },
   he: {
     title: "חוויות קפה בתל אביב-יפו",
-    intro: "קחו הפסקת קפה ביפו וגלו מה עומד מאחורי מה שיש בכוס. בסטודיו Concept:Coffee המייסד אוון גואל מעביר סדנאות קפה ספיישלטי מעשיות למתחילים, למי שמכינים קפה בבית ולכל מי שסקרנים לטעום משהו חדש.",
+    intro: "קחו הפסקת קפה בלב תל אביב וגלו מה עומד מאחורי מה שיש בכוס. בסטודיו Concept:Coffee המייסד אוון גואל מעביר סדנאות קפה ספיישלטי מעשיות למתחילים, למי שמכינים קפה בבית ולכל מי שסקרנים לטעום משהו חדש.",
     workshops: "לכל הסדנאות",
     ask: "בירור על סדנה פרטית",
     inquiry: "היי אוון, אני מתכנן/ת ביקור בתל אביב-יפו ואשמח לשמוע על סדנת קפה פרטית.",
-    photo: "חלל הסדנאות של Concept:Coffee ביפו",
+    photo: "חלל הסדנאות של Concept:Coffee",
     optionsTitle: "מצאו את הסדנה שמתאימה לביקור שלכם",
     options: {
       tasting: "טעמו סוגי קפה זה לצד זה וגלו איך המקור, שיטת העיבוד והקלייה משפיעים על הטעם.",

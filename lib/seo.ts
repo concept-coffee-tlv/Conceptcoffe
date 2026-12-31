@@ -26,8 +26,8 @@ export const publicPages = {
     he: { title: "הצהרת נגישות", description: "מידע על נגישות האתר והסדנאות של Concept:Coffee, בקשת התאמות נגישות ויצירת קשר לקבלת סיוע בהזמנה." },
   },
   "/about": {
-    en: { title: "About Our Coffee Studio", description: "Meet Evan Goel, founder of Concept:Coffee, and discover the specialty coffee education studio he built in Jaffa." },
-    he: { title: "על הסטודיו לקפה", description: "הכירו את אוון גואל, מייסד Concept:Coffee, ואת הסטודיו שהקים ביפו ללימוד קפה ספיישלטי." },
+    en: { title: "About Our Coffee Studio", description: "Meet Evan Goel, founder of Concept:Coffee, and discover the specialty coffee education studio he built in Tel Aviv." },
+    he: { title: "על הסטודיו לקפה", description: "הכירו את אוון גואל, מייסד Concept:Coffee, ואת הסטודיו שהקים בתל אביב ללימוד קפה ספיישלטי." },
   },
   "/blog": {
     en: { title: "Coffee Brewing and Tasting Guides", description: "Explore Concept:Coffee’s educational guides to coffee brewing and cupping, from French press and V60 to tasting methods." },
@@ -58,16 +58,16 @@ export const publicPages = {
     he: { title: "סדנאות קפה פרטיות בתל אביב-יפו", description: "גלו את הסדנאות הפרטיות של Concept:Coffee: טעימות קפה, בריסטה, קלייה, קאפינג, לאטה ארט וסדנאות בהתאמה אישית." },
   },
   "/workshops/tasting": {
-    en: { title: "Concept:Tasting | Guided Coffee Tasting", description: "Taste specialty coffees side by side and learn how origin, processing and roasting affect flavor in a private 90-minute workshop in Jaffa." },
-    he: { title: "Concept:Tasting | סדנת טעימות קפה", description: "טעמו סוגי קפה ספיישלטי זה לצד זה וגלו איך המקור, העיבוד והקלייה משפיעים על הטעם, בסדנה פרטית של 90 דקות ביפו." },
+    en: { title: "Concept:Tasting | Guided Coffee Tasting", description: "Taste specialty coffees side by side and learn how origin, processing and roasting affect flavor in a private 90-minute workshop in Tel Aviv." },
+    he: { title: "Concept:Tasting | סדנת טעימות קפה", description: "טעמו סוגי קפה ספיישלטי זה לצד זה וגלו איך המקור, העיבוד והקלייה משפיעים על הטעם, בסדנה פרטית של 90 דקות בתל אביב." },
   },
   "/workshops/barista": {
     en: { title: "Concept:Barista | Espresso and Barista Skills", description: "Practice dialing in espresso, steaming milk and making café drinks in Concept:Coffee’s private two-hour barista workshop." },
     he: { title: "Concept:Barista | סדנת בריסטה ואספרסו", description: "תרגלו כיוון אספרסו, הקצפת חלב והכנת משקאות קפה בסדנת בריסטה פרטית של שעתיים ב־Concept:Coffee." },
   },
   "/workshops/cupping": {
-    en: { title: "Concept:Cupping | Coffee Cupping Workshop", description: "Learn the professional method for evaluating coffee aroma, flavor and texture in a private 90-minute cupping workshop in Jaffa." },
-    he: { title: "Concept:Cupping | סדנת קאפינג", description: "למדו את שיטת הטעימה המקצועית להערכת ארומה, טעם ומרקם של קפה בסדנה פרטית של 90 דקות ביפו." },
+    en: { title: "Concept:Cupping | Coffee Cupping Workshop", description: "Learn the professional method for evaluating coffee aroma, flavor and texture in a private 90-minute cupping workshop in Tel Aviv." },
+    he: { title: "Concept:Cupping | סדנת קאפינג", description: "למדו את שיטת הטעימה המקצועית להערכת ארומה, טעם ומרקם של קפה בסדנה פרטית של 90 דקות בתל אביב." },
   },
   "/workshops/roasting": {
     en: { title: "Concept:Roasting | Coffee Roasting Workshop", description: "Discover how green coffee becomes roasted coffee and compare roast profiles in Concept:Coffee’s private two-hour roasting workshop." },
@@ -82,8 +82,8 @@ export const publicPages = {
     he: { title: "Concept:Custom | סדנת קפה בהתאמה אישית", description: "תכננו מפגש פרטי ב־Concept:Coffee סביב אספרסו, לאטה ארט, קפה פילטר או קאפינג, בתיאום גמיש." },
   },
   "/coffee-experiences-tel-aviv": {
-    en: { title: "Coffee Experiences in Tel Aviv–Jaffa", description: "Visiting Tel Aviv–Jaffa? Explore private coffee tastings and hands-on specialty coffee workshops in English at Concept:Coffee’s Jaffa studio." },
-    he: { title: "חוויות קפה בתל אביב-יפו", description: "מחפשים פעילות ביפו? גלו טעימות קפה וסדנאות מעשיות בעברית ובאנגלית בסטודיו Concept:Coffee." },
+    en: { title: "Coffee Experiences in Tel Aviv–Jaffa", description: "Visiting Tel Aviv–Jaffa? Explore private coffee tastings and hands-on specialty coffee workshops in English at Concept:Coffee’s studio on Nahalat Binyamin." },
+    he: { title: "חוויות קפה בתל אביב-יפו", description: "מחפשים פעילות בתל אביב? גלו טעימות קפה וסדנאות מעשיות בעברית ובאנגלית בסטודיו Concept:Coffee." },
   },
   "/coffee-workshops-for-groups": {
     en: { title: "Private Coffee Workshops for Groups in Tel Aviv–Jaffa", description: "Arrange a private coffee tasting or hands-on workshop in Tel Aviv–Jaffa for your team, visiting group, or celebration. Available in English or Hebrew." },

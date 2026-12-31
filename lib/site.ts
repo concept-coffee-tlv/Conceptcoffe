@@ -9,6 +9,7 @@ export const site = {
   phoneDisplay: "058-400-1289",
   instagram: "https://www.instagram.com/conceptcoffee_tlv",
   whatsapp: "https://wa.me/972584001289",
+  googleBusinessUrl: "https://www.google.com/maps/search/?api=1&query=Concept%3ACoffee%20Studio%20%26%20Workshops&query_place_id=ChIJ1SBBM2K-LiERWmdz3AZiSHc",
   showSpecialClasses: false,
   address: {
     en: { street: "Nahalat Binyamin 90", city: "Tel Aviv–Yafo" },
@@ -24,7 +25,7 @@ export function studioAddress(locale: string) {
 
 export function studioMapEmbed(locale: string) {
   const map = new URL("https://maps.google.com/maps")
-  map.searchParams.set("q", `${site.name} Studio & Workshops, ${studioAddress("en")}, Israel`)
+  map.searchParams.set("q", `${studioAddress("en")}, Israel`)
   map.searchParams.set("output", "embed")
   map.searchParams.set("hl", locale)
   return map.href

@@ -45,11 +45,11 @@ In **Concept:Tasting**, you compare specialty coffees with an instructor and dis
 
 ### Unique Coffee Experiences in Tel Aviv–Jaffa
 
-Give yourself a little time between stops in Jaffa to sit down and focus on a cup of coffee. At Concept:Coffee, you can spend 90 minutes tasting coffees side by side. You’ll compare their aroma and texture and discuss how they came to taste different. It’s easy to do with a friend or a partner, because you both have the same cups in front of you and can compare what you notice.
+Give yourself a little time between stops in Tel Aviv to sit down and focus on a cup of coffee. At Concept:Coffee, you can spend 90 minutes tasting coffees side by side. You’ll compare their aroma and texture and discuss how they came to taste different. It’s easy to do with a friend or a partner, because you both have the same cups in front of you and can compare what you notice.
 
 If your group enjoys making things together, set aside two hours for a barista or latte art session. Espresso turns into a lesson in grind and timing when you’re pulling a shot yourself. In latte art, pouring a recognizable pattern starts with getting the texture of the milk right.
 
-The studio is near Jaffa Port at Yonatan Ratosh 2, Tel Aviv–Yafo. Check the workshop length and book before you plan the rest of your day. Ask for your preferred teaching language when you book and mention your travel dates if you need help finding a fit.
+The studio is at Nahalat Binyamin 90, Tel Aviv–Yafo. Check the workshop length and book before you plan the rest of your day. Ask for your preferred teaching language when you book and mention your travel dates if you need help finding a fit.
 
 **Links for publication** Visitor page, Concept:Tasting, Concept:Barista and Concept:Latte Art. Confirm the address and map before publication.
 

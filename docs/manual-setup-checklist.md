@@ -2,7 +2,7 @@
 
 ## Before approving the pull request
 
-- [ ] Confirm the current studio address and Google Maps pin, public phone and email, workshop languages, durations and approved photography. The site displays Yonatan Ratosh 2, Tel Aviv–Yafo. If plans change, update `lib/site.ts` and both business listings together on the effective date.
+- [ ] Confirm the current studio address and Google Maps pin, public phone and email, workshop languages, durations and approved photography. The site is configured for Nahalat Binyamin 90, Tel Aviv–Yafo. Verify the deployed website and the existing Google Business Profile after the move. If plans change, update `lib/site.ts` and both business listings together on the effective date.
 - [ ] Verify indoor capacity by workshop format and equipment, and off-site capacity by venue and format. Approve any edits to the homepage’s existing “10-50+ participants” card and the FAQ’s “All workshops are private” wording separately.
 - [ ] Read both landing pages in English and Hebrew in a protected preview. Confirm the group inquiry form and inbox delivery.
 - [ ] In Contentful, confirm the `myBlogs` model and exact English and Hebrew delivery locale codes. Set `CONTENTFUL_EN_LOCALE` or `CONTENTFUL_HE_LOCALE` only if they differ from `en-US` and `he`. Keep the existing delivery credentials server-only. Enable localized title, rich text, slug, excerpt and image description fields as applicable. Publish a test translation to the review environment and confirm the two slugs, alternate URLs, and language switcher. [Contentful localization](https://www.contentful.com/developers/docs/references/content-delivery-api/localization/)

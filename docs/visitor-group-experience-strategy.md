@@ -38,7 +38,7 @@ Link each name to the corresponding existing workshop page.
 
 ### Agree on the language, venue and timing
 
-Workshops are offered in English or Hebrew by arrangement. The studio is listed at Yonatan Ratosh 2, Tel Aviv–Yafo. Include a realistic arrival window and any access needs in your inquiry. For a larger group or a program at a hotel, campus or event space, ask about a guided tasting, presentation or adapted activity at a suitable external venue. Send the estimated group size and available time, and we’ll confirm whether the plan fits the space and format.
+Workshops are offered in English or Hebrew by arrangement. The studio is located at Nahalat Binyamin 90, Tel Aviv–Yafo. Include a realistic arrival window and any access needs in your inquiry. For a larger group or a program at a hotel, campus or event space, ask about a guided tasting, presentation or adapted activity at a suitable external venue. Send the estimated group size and available time, and we’ll confirm whether the plan fits the space and format.
 
 ### Send an itinerary request
 

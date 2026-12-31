@@ -1,4 +1,5 @@
 import { Star } from "lucide-react"
+import { site } from "@/lib/site"
 import { useTranslations } from "next-intl"
 
 function StarRating({ rating, label }: { rating: number; label?: string }) {
@@ -46,7 +47,7 @@ export function GoogleReviews() {
       <div className="mx-auto px-6 lg:px-16">
         <div className="text-center mb-16">
           <a
-            href="https://www.google.com/maps/place/Concept:Coffee+Studio+%26+Workshops/@32.0562859,34.754659,17z/data=!3m1!4b1!4m6!3m5!1s0x212ebe62334120d5:0x77486206dc73675a!8m2!3d32.0562814!4d34.7572339!16s%2Fg%2F11wflmy036?entry=ttu&g_ep=EgoyMDI2MDExMy4wIKXMDSoASAFQAw%3D%3D"
+            href={site.googleBusinessUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2 mb-4 hover:opacity-80 transition-opacity"
@@ -60,7 +61,7 @@ export function GoogleReviews() {
             <span className="text-lg font-medium">{t("googleReviews")}</span>
           </a>
           <a
-            href="https://www.google.com/maps/place/Concept:Coffee+Studio+%26+Workshops/@32.0562859,34.754659,17z/data=!3m1!4b1!4m6!3m5!1s0x212ebe62334120d5:0x77486206dc73675a!8m2!3d32.0562814!4d34.7572339!16s%2Fg%2F11wflmy036?entry=ttu&g_ep=EgoyMDI2MDExMy4wIKXMDSoASAFQAw%3D%3D"
+            href={site.googleBusinessUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center justify-center gap-2 hover:opacity-80 transition-opacity"
@@ -90,7 +91,7 @@ export function GoogleReviews() {
 
         <div className="text-center mt-10">
           <a
-            href="https://www.google.com/maps/place/Concept:Coffee+Studio+%26+Workshops/@32.0562859,34.754659,17z/data=!3m1!4b1!4m6!3m5!1s0x212ebe62334120d5:0x77486206dc73675a!8m2!3d32.0562814!4d34.7572339!16s%2Fg%2F11wflmy036?entry=ttu&g_ep=EgoyMDI2MDExMy4wIKXMDSoASAFQAw%3D%3D"
+            href={site.googleBusinessUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline"
