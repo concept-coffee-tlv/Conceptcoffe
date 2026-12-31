@@ -35,7 +35,7 @@ export function BookingWidget({ url, title, locale, workshop, fallbackLabel, min
     const observer = new MutationObserver(labelFrame)
     observer.observe(element, { childList: true, subtree: true })
     return () => observer.disconnect()
-  }, [title]
+  }, [title])
 
   const fallback = (
     <TrackedAnchor
