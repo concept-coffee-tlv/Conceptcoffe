@@ -16,7 +16,7 @@ export function AboutSeenOn() {
         </div>
         <div className="max-w-3xl mx-auto">
           <div className="aspect-video rounded-xl overflow-hidden">
-            <ExternalEmbed locale={locale} type="video" src="https://www.youtube-nocookie.com/embed/_KsJNgBFJPw" externalUrl="https://www.youtube.com/watch?v=_KsJNgBFJPw" title={locale === "he" ? "Concept:Coffee בתקשורת" : "Concept:Coffee featured video"} />
+            <ExternalEmbed type="video" src="https://www.youtube-nocookie.com/embed/_KsJNgBFJPw" title={locale === "he" ? "Concept:Coffee בתקשורת" : "Concept:Coffee featured video"} />
           </div>
         </div>
       </div>

@@ -2,6 +2,7 @@ import { PageStructuredData } from "@/components/structured-data"
 import { pageMetadata, type LocalePageProps } from "@/lib/seo"
 import { BookingWidget } from "@/components/booking-widget"
 import { Header } from "@/components/header"
+import { MotionVideo } from "@/components/motion-video"
 import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import { getTranslations, setRequestLocale } from "next-intl/server"
@@ -53,15 +54,7 @@ export default async function CommunityPage({ params }: LocalePageProps) {
 
               {/* Right side - Video */}
               <div className="rounded-xl overflow-hidden max-w-[320px] mx-auto">
-                <video
-                  controls
-                  preload="metadata"
-                  muted
-                  playsInline
-                  className="w-full h-auto"
-                >
-                  <source src="/videos/community.mp4" type="video/mp4" />
-                </video>
+                <MotionVideo src="/videos/community.mp4" className="w-full h-auto" title={locale === "he" ? "מפגשי קהילת הקפה" : "Coffee community events"} />
               </div>
             </div>
           </div>

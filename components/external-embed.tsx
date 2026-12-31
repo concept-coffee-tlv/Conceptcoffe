@@ -1,22 +1,26 @@
 "use client"
 
-import { useState } from "react"
-import { Link } from "@/src/i18n/navigation"
+import { useMotionPreference } from "@/hooks/use-motion-preference"
 
-export function ExternalEmbed({ locale, type, src, externalUrl, title }: { locale: string; type: "map" | "video"; src: string; externalUrl: string; title: string }) {
-  const [loaded, setLoaded] = useState(false)
-  const he = locale === "he"
-  const provider = type === "map" ? "Google Maps" : "YouTube"
-  return loaded ? (
-    <iframe src={src} title={title} width="100%" height="100%" className="h-full w-full border-0" loading="lazy" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" allow={type === "video" ? "encrypted-media; picture-in-picture" : undefined} />
-  ) : (
-    <div className="flex h-full min-h-48 flex-col items-center justify-center gap-3 bg-muted/50 p-5 text-center text-foreground">
-      <p className="font-semibold">{provider}</p>
-      <p className="text-sm max-w-md">{he ? `טעינת התוכן תיצור חיבור ל־${provider} ועשויה להעביר נתוני חיבור ולהשתמש בעוגיות או באמצעי אחסון של השירות. ` : `Loading this content connects to ${provider}, which may receive connection data and use its own cookies or storage. `}<Link href="/privacy" className="underline underline-offset-4">{he ? "מדיניות פרטיות" : "Privacy policy"}</Link></p>
-      <div className="flex flex-wrap justify-center gap-3">
-        <button type="button" onClick={() => setLoaded(true)} className="rounded-md bg-primary text-primary-foreground px-4 py-2 min-h-11 font-medium">{he ? "טעינת התוכן" : "Load " + (type === "map" ? "map" : "video")}</button>
-        <a href={externalUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 py-2">{he ? "פתיחה באתר החיצוני" : "Open on provider site"}</a>
-      </div>
-    </div>
-  )
+export function ExternalEmbed({ type, src, title }: { type: "map" | "video"; src: string; title: string }) {
+  const reduced = useMotionPreference()
+
+  if (type === "map") {
+    return <iframe src={src} title={title} width="100%" height="100%" className="h-full w-full border-0" loading="lazy" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" />
+  }
+
+  // Wait only for the saved motion preference, not a visitor click.
+  if (reduced === null) return null
+
+  const url = new URL(src)
+  const videoId = url.pathname.split("/").filter(Boolean).pop()
+  url.searchParams.set("autoplay", reduced ? "0" : "1")
+  url.searchParams.set("mute", "1")
+  url.searchParams.set("playsinline", "1")
+  url.searchParams.set("loop", reduced ? "0" : "1")
+  if (videoId) url.searchParams.set("playlist", videoId)
+  const embedUrl = url.toString()
+
+  // Changing the source stops the existing player even across the iframe boundary.
+  return <iframe key={embedUrl} src={embedUrl} title={title} width="100%" height="100%" className="h-full w-full border-0" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture" />
 }

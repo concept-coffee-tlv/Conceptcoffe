@@ -7,7 +7,7 @@ import { useLocale } from "next-intl"
 import { createPortal } from "react-dom"
 import { Link } from "@/src/i18n/navigation"
 
-const storageKey = "concept-coffee-display-preferences-v1"
+import { displayPreferencesStorageKey as storageKey } from "@/hooks/use-motion-preference"
 const defaults = {
   size: "100", contrast: "default", spacing: false, readable: false,
   links: false, motion: false, grayscale: false, pointer: false, guide: false,

@@ -2,28 +2,20 @@
 
 import { useEffect, useRef, useState } from "react"
 import { Pause, Play } from "lucide-react"
+import { useMotionPreference } from "@/hooks/use-motion-preference"
 
 export function HeroVideo({ playLabel, pauseLabel }: { playLabel: string; pauseLabel: string }) {
   const video = useRef<HTMLVideoElement>(null)
   const [playing, setPlaying] = useState(false)
 
+  const reduced = useMotionPreference()
+
   useEffect(() => {
-    const preference = window.matchMedia("(prefers-reduced-motion: reduce)")
     const element = video.current
-    if (!element) return
-
-    function pauseForPreference(event: MediaQueryListEvent) {
-      if (event.matches) element?.pause()
-    }
-
-    const root = document.documentElement
-    const reduceMotion = () => preference.matches || root.dataset.ccMotion === "true"
-    if (!reduceMotion()) void element.play().catch(() => {})
-    const observer = new MutationObserver(() => { if (reduceMotion()) element.pause() })
-    observer.observe(root, { attributes: true, attributeFilter: ["data-cc-motion"] })
-    preference.addEventListener("change", pauseForPreference)
-    return () => { observer.disconnect(); preference.removeEventListener("change", pauseForPreference) }
-  }, [])
+    if (!element || reduced === null) return
+    if (reduced) element.pause()
+    else void element.play().catch(() => {})
+  }, [reduced])
 
   function togglePlayback() {
     const element = video.current
@@ -39,7 +31,7 @@ export function HeroVideo({ playLabel, pauseLabel }: { playLabel: string; pauseL
           ref={video}
           id="home-hero-video"
           muted
-          loop
+          loop={reduced === false}
           playsInline
           preload="none"
           poster="/videos/hero-poster.jpg"

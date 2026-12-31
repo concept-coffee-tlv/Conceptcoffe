@@ -35,7 +35,7 @@ const copy = {
       ]},
       { title: "3. Cookies and website analytics", paragraphs: [
         "Essential browser storage remembers language, accessibility and privacy preferences. Vercel Web Analytics and Speed Insights are optional and off unless you enable them. You can change your choice using Privacy settings below or in the footer; declining does not prevent browsing or booking.",
-        "Maps and embedded videos load when you choose to open them. The Monkeybook booking form loads automatically on workshop booking pages. External providers may use cookies or their own analytics or advertising tracking; your website analytics choice does not control their services. Review their privacy options before using them.",
+        "Google Maps, embedded YouTube videos and Monkeybook booking forms load automatically on the pages where they appear and may send connection information to their providers. External providers may use cookies or their own analytics or advertising tracking; your website analytics choice does not control their services. Review their privacy options before using them.",
       ]},
       { title: "4. Marketing and community updates", paragraphs: [
         "We may send occasional offers and workshop or event updates by email, WhatsApp or SMS only where permitted by applicable law, such as with valid prior consent or where all requirements of a statutory exception are met. We treat marketing consent as separate from booking and record affirmative choices by channel. A booking or inquiry alone is not marketing consent.",
@@ -81,7 +81,7 @@ const copy = {
       ]},
       { title: "3. עוגיות ומדידת שימוש באתר", paragraphs: [
         "אחסון חיוני בדפדפן משמש לשמירת העדפות שפה, נגישות ופרטיות. Vercel Web Analytics ו־Speed Insights הם כלי מדידה אופציונליים, הכבויים עד שתאשרו את הפעלתם. ניתן לשנות את הבחירה בהגדרות הפרטיות שלהלן או בתחתית האתר; סירוב אינו מונע גלישה או הזמנה.",
-        "מפות וסרטונים מוטמעים נטענים לפי בחירתכם. טופס ההזמנה של Monkeybook נטען אוטומטית בעמודי הזמנת סדנאות. ספקים חיצוניים עשויים להשתמש בעוגיות או בכלי מדידה ומעקב פרסומי משלהם. בחירת המדידה באתר אינה שולטת בשירותיהם. מומלץ לבדוק את אפשרויות הפרטיות שלהם לפני השימוש.",
+        "מפות Google, סרטוני YouTube מוטמעים וטופסי ההזמנה של Monkeybook נטענים אוטומטית בעמודים שבהם הם מופיעים ועשויים להעביר נתוני חיבור לספקים. ספקים חיצוניים עשויים להשתמש בעוגיות או בכלי מדידה ומעקב פרסומי משלהם. בחירת המדידה באתר אינה שולטת בשירותיהם. מומלץ לבדוק את אפשרויות הפרטיות שלהם לפני השימוש.",
       ]},
       { title: "4. דיוור שיווקי ועדכוני קהילה", paragraphs: [
         "ייתכן שנשלח הצעות ועדכונים מזדמנים על סדנאות ואירועים בדוא״ל, ב־WhatsApp או ב־SMS, רק ככל שמותר לפי דין, למשל בהסכמה תקפה מראש או בהתקיים מלוא התנאים של חריג הקבוע בדין. ההסכמה לשיווק נפרדת מההזמנה, ואנו מתעדים הסכמות חיוביות לפי אמצעי הקשר. הזמנה או פנייה כשלעצמה אינה הסכמה לשיווק.",

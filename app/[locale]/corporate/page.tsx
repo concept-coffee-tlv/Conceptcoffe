@@ -4,6 +4,7 @@ import { PageStructuredData } from "@/components/structured-data"
 import { canViewAudiencePages, pageMetadata, type LocalePageProps } from "@/lib/seo"
 import { groupCopy } from "@/lib/audience-content"
 import { Header } from "@/components/header"
+import { MotionVideo } from "@/components/motion-video"
 import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import Image from "next/image"
@@ -65,26 +66,10 @@ export default async function CorporatePage({ params }: LocalePageProps) {
               {/* Right side - Videos */}
               <div className="grid grid-cols-2 gap-4">
                 <div className="rounded-xl overflow-hidden">
-                  <video
-                    controls
-                    preload="metadata"
-                    muted
-                    playsInline
-                    className="w-full h-full object-cover"
-                  >
-                    <source src="/videos/corporate.mp4" type="video/mp4" />
-                  </video>
+                  <MotionVideo src="/videos/corporate.mp4" className="w-full h-full object-cover" title={locale === "he" ? "סדנת קפה לחברות" : "Corporate coffee workshop"} />
                 </div>
                 <div className="rounded-xl overflow-hidden">
-                  <video
-                    controls
-                    preload="metadata"
-                    muted
-                    playsInline
-                    className="w-full h-full object-cover"
-                  >
-                    <source src="/videos/corporatevideo2.mp4" type="video/mp4" />
-                  </video>
+                  <MotionVideo src="/videos/corporatevideo2.mp4" className="w-full h-full object-cover" title={locale === "he" ? "סדנת קפה לקבוצה" : "Group coffee workshop"} />
                 </div>
               </div>
             </div>

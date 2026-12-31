@@ -2,7 +2,7 @@
 
 import { hasLocale } from "next-intl"
 import { groupCopy } from "@/lib/audience-content"
-import { contactKind, inquiryLimits, marketingConsentCopy, marketingConsentVersion, type InquiryStatus } from "@/lib/group-inquiry"
+import { contactKind, inquiryLimits, type InquiryStatus } from "@/lib/group-inquiry"
 import { canViewAudiencePages } from "@/lib/seo"
 import { routing, type Locale } from "@/src/i18n/routing"
 
@@ -59,23 +59,13 @@ export async function sendGroupInquiry(
     return "invalidPlanning"
   }
 
-  // Consent is separately affirmative, restricted to the submitted contact method, and not a subscription action.
-  const availableMarketingChannels = isEmail ? (["email"] as const) : (["whatsapp", "sms"] as const)
-  const consentedChannels = availableMarketingChannels.filter((channel) => form.get(`marketing_${channel}`) === "yes")
-  const consentText = marketingConsentCopy[locale === "he" ? "he" : "en"]
   const submission = {
     subject: "Group workshop inquiry",
     name,
     ...(isEmail ? { email: contact } : { phone: contact }),
     message: interest,
     "Page language": locale === "he" ? "Hebrew" : "English",
-    "Marketing consent": consentedChannels.length ? consentedChannels.join(", ") : "No new consent recorded",
-    ...(consentedChannels.length ? {
-      "Marketing consent date (UTC)": new Date().toISOString(),
-      "Marketing consent source": "Concept:Coffee group inquiry form",
-      "Marketing consent version": marketingConsentVersion,
-      "Marketing consent wording": [...consentedChannels.map((channel) => consentText[channel]), consentText.note].join("\n"),
-    } : {}),
+    "Marketing consent": "Not collected (inquiry only)",
     "Estimated group size": count || undefined,
     "Preferred date": preferredDate || undefined,
     Occasion: occasion || undefined,
